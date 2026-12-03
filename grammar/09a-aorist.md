@@ -15,6 +15,8 @@ where the **stress** and the **έ-** go.
 | **εσείς** | 2nd plural | **-ατε** |
 | **αυτοί / αυτές / αυτά** | 3rd plural | **-αν / -ανε** |
 
+**Χθες / πέρσι / στις 5 → aorist:** Χτες άκουσα μουσική. Χθες πήγα στο σινεμά.
+
 ## 2. THE AUGMENT RULE (why "έ-" appears)
 
 Past-tense stress must fall on the **3rd syllable from the end**. If the word is too short to
@@ -30,8 +32,6 @@ have one, prefix **έ-** to carry the stress.
 | **αυτοί / αυτές / αυτά** | 3rd plural | **έ**γραψαν *or* γράψα**νε** | either add έ- or add -νε |
 
 - **Long verbs never take έ-**, the stress just moves: πλήρωσα → πληρώσαμε, διάβασα → διαβάσαμε.
-- **Verbs with a prefix** take the augment **inside**, and lose it in the plural:
-  επιστρέφω → επ**έ**στρεψα → επιστρέψαμε, περιγράφω → περι**έ**γραψα → περιγράψαμε.
 - **Irregular stems that start with a vowel keep it**: είδα → **είδ**αμε, ήρθα → **ήρθ**αμε,
   ήπια → **ήπι**αμε. Only a real έ- augment drops: έφαγα → φάγαμε.
 
@@ -76,8 +76,8 @@ grid shows is the stem, the έ- and the stress moving. The ending is in bold. Th
 names the pattern, the verb, and what to notice. Hover a cell (or tap it) for the pronoun and
 the meaning.
 
-Rows run **regular stems** first, then **irregular stems**, then the **passive aorist** of the
--μαι verbs (sheet 11b explains those). The 3rd plural is given in **-αν**; the spoken **-ανε**
+Rows run **regular stems** first, then **irregular stems**, then the three **-θηκα** verbs KLIK
+teaches (κοιμάμαι, θυμάμαι, λυπάμαι — sheet 11b). The 3rd plural is given in **-αν**; the spoken **-ανε**
 (έγραψανε, γράψανε) is just as correct.
 
 | Tense & group | 1st singular | 2nd singular | 3rd singular | 1st plural | 2nd plural | 3rd plural |
@@ -102,9 +102,6 @@ Rows run **regular stems** first, then **irregular stems**, then the **passive a
 | **Aorist -αξα** πετάω — -άω → -αξα | πέταξ**α** | πέταξ**ες** | πέταξ**ε** | πετάξ**αμε** | πετάξ**ατε** | πέταξ**αν** |
 | **Aorist -εσα** φοράω — -άω → -εσα (πονάω) | φόρεσ**α** | φόρεσ**ες** | φόρεσ**ε** | φορέσ**αμε** | φορέσ**ατε** | φόρεσ**αν** |
 | **Aorist -εσα** μπορώ — -ώ → -εσα (καλώ) | μπόρεσ**α** | μπόρεσ**ες** | μπόρεσ**ε** | μπορέσ**αμε** | μπορέσ**ατε** | μπόρεσ**αν** |
-| **Aorist -ψα** επιστρέφω — prefix: the augment goes inside, επ-έ-στρεψα | επέστρεψ**α** | επέστρεψ**ες** | επέστρεψ**ε** | επιστρέψ**αμε** | επιστρέψ**ατε** | επέστρεψ**αν** |
-| **Aorist -ψα** περιγράφω — prefix: περι-έ-γραψα | περιέγραψ**α** | περιέγραψ**ες** | περιέγραψ**ε** | περιγράψ**αμε** | περιγράψ**ατε** | περιέγραψ**αν** |
-| **Aorist -ξα** επιλέγω — prefix: επ-έ-λεξα | επέλεξ**α** | επέλεξ**ες** | επέλεξ**ε** | επιλέξ**αμε** | επιλέξ**ατε** | επέλεξ**αν** |
 | **Irregular aorist** βλέπω — new stem είδ- · the ει- stays in the plural | είδ**α** | είδ**ες** | είδ**ε** | είδ**αμε** | είδ**ατε** | είδ**αν** |
 | **Irregular aorist** λέω — new stem είπ- · ει- stays | είπ**α** | είπ**ες** | είπ**ε** | είπ**αμε** | είπ**ατε** | είπ**αν** |
 | **Irregular aorist** έρχομαι — new stem ήρθ- · -μαι verb, active endings | ήρθ**α** | ήρθ**ες** | ήρθ**ε** | ήρθ**αμε** | ήρθ**ατε** | ήρθ**αν** |
@@ -130,16 +127,7 @@ Rows run **regular stems** first, then **irregular stems**, then the **passive a
 | **Irregular aorist** κάθομαι — -μαι verb, active endings · κάθισα | κάθισ**α** | κάθισ**ες** | κάθισ**ε** | καθίσ**αμε** | καθίσ**ατε** | κάθισ**αν** |
 | **Passive aorist -θηκα** κοιμάμαι — -άμαι → -ήθηκα | κοιμή**θηκα** | κοιμή**θηκες** | κοιμή**θηκε** | κοιμη**θήκαμε** | κοιμη**θήκατε** | κοιμή**θηκαν** |
 | **Passive aorist -θηκα** θυμάμαι — -άμαι → -ήθηκα | θυμή**θηκα** | θυμή**θηκες** | θυμή**θηκε** | θυμη**θήκαμε** | θυμη**θήκατε** | θυμή**θηκαν** |
-| **Passive aorist -θηκα** φοβάμαι — -άμαι → -ήθηκα | φοβή**θηκα** | φοβή**θηκες** | φοβή**θηκε** | φοβη**θήκαμε** | φοβη**θήκατε** | φοβή**θηκαν** |
-| **Passive aorist -θηκα** ντύνομαι — -ν- drops: ντύ-θηκα | ντύ**θηκα** | ντύ**θηκες** | ντύ**θηκε** | ντυ**θήκαμε** | ντυ**θήκατε** | ντύ**θηκαν** |
-| **Passive aorist -θηκα** βρίσκομαι — new stem βρέ- | βρέ**θηκα** | βρέ**θηκες** | βρέ**θηκε** | βρε**θήκαμε** | βρε**θήκατε** | βρέ**θηκαν** |
-| **Passive aorist -θηκα** αισθάνομαι — -ν- stays: αισθάν-θηκα | αισθάν**θηκα** | αισθάν**θηκες** | αισθάν**θηκε** | αισθαν**θήκαμε** | αισθαν**θήκατε** | αισθάν**θηκαν** |
-| **Passive aorist -τηκα** χρειάζομαι — -ζ- → -στηκα | χρειάσ**τηκα** | χρειάσ**τηκες** | χρειάσ**τηκε** | χρειασ**τήκαμε** | χρειασ**τήκατε** | χρειάσ**τηκαν** |
-| **Passive aorist -τηκα** σκέφτομαι — -φτ- → -φτηκα | σκέφ**τηκα** | σκέφ**τηκες** | σκέφ**τηκε** | σκεφ**τήκαμε** | σκεφ**τήκατε** | σκέφ**τηκαν** |
-| **Passive aorist -τηκα** επισκέπτομαι — -πτ- → -φτηκα | επισκέφ**τηκα** | επισκέφ**τηκες** | επισκέφ**τηκε** | επισκεφ**τήκαμε** | επισκεφ**τήκατε** | επισκέφ**τηκαν** |
-| **Passive aorist -τηκα** παντρεύομαι — -εύ- → -εύτηκα | παντρεύ**τηκα** | παντρεύ**τηκες** | παντρεύ**τηκε** | παντρευ**τήκαμε** | παντρευ**τήκατε** | παντρεύ**τηκαν** |
-| **Passive aorist -ηκα** χαίρομαι — -ηκα with no θ · χάρ-ηκα | χάρ**ηκα** | χάρ**ηκες** | χάρ**ηκε** | χαρ**ήκαμε** | χαρ**ήκατε** | χάρ**ηκαν** |
-| **Passive aorist -ηκα** φαίνομαι — -ηκα with no θ · φάν-ηκα | φάν**ηκα** | φάν**ηκες** | φάν**ηκε** | φαν**ήκαμε** | φαν**ήκατε** | φάν**ηκαν** |
+| **Passive aorist -θηκα** λυπάμαι — -άμαι → -ήθηκα | λυπή**θηκα** | λυπή**θηκες** | λυπή**θηκε** | λυπη**θήκαμε** | λυπη**θήκατε** | λυπή**θηκαν** |
 
 What the grid shows at a glance:
 
@@ -148,7 +136,9 @@ What the grid shows at a glance:
 | **έ- only in the 3-syllable gap** | 1st/2nd/3rd singular and 3rd plural of short stems: έγραψα, έφαγα, έμεινα — never in -αμε / -ατε |
 | **The stress never goes further back than the 3rd syllable from the end** | δούλεψα → δουλέψαμε, πλήρωσα → πληρώσαμε |
 | **A vowel that belongs to the stem stays** | είδα / είδαμε, ήρθα / ήρθαμε, ήπια / ήπιαμε |
-| **Passive rows jump the stress onto -θή-** | κοιμήθηκα → κοιμηθήκαμε, χάρηκα → χαρήκαμε |
+| **Passive rows jump the stress onto -θή-** | κοιμήθηκα → κοιμηθήκαμε, λυπήθηκα → λυπηθήκαμε |
+
+Fixed forms you will meet: Χάρηκα! (nice to meet you), φάνηκε, παντρεύτηκε.
 
 ## 5. Drill grid — give the aorist 1st singular
 
@@ -175,9 +165,9 @@ What the grid shows at a glance:
 | δούλεψα | δουλέψαμε | ήρθα | **ήρθαμε** ⚠ |
 | έφυγα | φύγαμε | έφαγα | **φάγαμε** |
 | έμεινα | μείναμε | ήπια | **ήπιαμε** ⚠ |
-| πλήρωσα | πληρώσαμε | επέστρεψα | **επιστρέψαμε** ⚠ |
+| πλήρωσα | πληρώσαμε | έφτασα | **φτάσαμε** |
 | αγόρασα | αγοράσαμε | κατάλαβα | **καταλάβαμε** |
 | μίλησα | μιλήσαμε | ανέβηκα | **ανεβήκαμε** ⚠ |
 | έδωσα | δώσαμε | κοιμήθηκα | **κοιμηθήκαμε** ⚠ |
 
-→ Full irregular list on page 16. The passive aorist (-θηκα) is on sheet 11b.
+→ Full irregular list on page 16. The -θηκα past is on sheet 11b.

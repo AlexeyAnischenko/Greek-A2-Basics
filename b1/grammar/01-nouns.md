@@ -100,7 +100,7 @@ This is the F3 type from A2 page 4, now with its genitive plural filled in.
 ⚠ **ο νους** — μόνο στον ενικό. No plural at all.
 
 ✦ The **-ηδες** plural is the one the adjective type **-ης / -α / -ικο** borrows:
-ο μανάβης → οι μανάβηδες, so ζηλιάρης → οι ζηλιάρηδες (A2 page 7).
+ο μανάβης → οι μανάβηδες, so ζηλιάρης → οι ζηλιάρηδες (B1 page on adjectives).
 
 ## 6 · Ανισοσύλλαβα — feminine
 

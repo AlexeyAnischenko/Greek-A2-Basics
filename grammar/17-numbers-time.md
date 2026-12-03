@@ -30,7 +30,7 @@
 
 ## 2. ⚠ Which numbers DECLINE
 
-Only **1, 3, 4**, the **hundreds** and **1000** change form. Everything else is invariable.
+Only **1, 3 and 4** change with gender. The others you need at A2 stay the same (δύο, πέντε, δέκα, εκατό).
 
 ### 1 — ένας / μία / ένα
 
@@ -45,34 +45,23 @@ Only **1, 3, 4**, the **hundreds** and **1000** change form. Everything else is 
 | | Masculine | Feminine | Neuter |
 |---|---|---|---|
 | Nominative / Accusative | τρεις | τρεις | τρία |
-| Genitive | τριών | τριών | τριών |
 
 ### 4 — τέσσερις / τέσσερα
 
 | | Masculine | Feminine | Neuter |
 |---|---|---|---|
 | Nominative / Accusative | τέσσερις | τέσσερις | τέσσερα |
-| Genitive | τεσσάρων | τεσσάρων | τεσσάρων |
 
-### Hundreds & 1000 — decline like -ος / -ες / -α adjectives
-
-| Neuter (default) | Masculine | Feminine |
-|---|---|---|
-| διακόσι**α** | διακόσι**οι** | διακόσι**ες** |
-| πεντακόσι**α** | πεντακόσι**οι** | πεντακόσι**ες** |
-| χίλι**α** | χίλι**οι** | χίλι**ες** |
+### Examples
 
 | Examples | Meaning |
 |---|---|
 | **τρεις** άντρες / **τρεις** γυναίκες / **τρία** παιδιά | 3 men / women / children |
 | **τέσσερις** μέρες | 4 days |
-| **διακόσιες** ώρες | 200 hours |
 | **χίλια** ευρώ | 1000 euros |
-| **χίλιες** φορές | 1000 times |
-| δύο **χιλιάδες** άνθρωποι | 2000 people (χιλιάδα is a feminine noun) |
 
 ⚠ **εκατό → εκατόν** before another number: εκατόν είκοσι πέντε.
-⚠ **δύο** never declines: δύο άντρες, δύο γυναίκες, των δύο.
+⚠ **δύο** never declines: δύο άντρες, δύο γυναίκες.
 
 ## 3. Ordinal numbers — decline like -ος / -η / -ο adjectives
 

@@ -38,7 +38,7 @@
 | σε + ένα | **σ' ένα** | **σ' ένα** μαγαζί |
 
 **από** contracts optionally: από τον → **απ' τον**, από το → **απ' το**, από την → **απ' την**.
-**με / για / σαν** may elide before a vowel: **μ' αυτόν**, **γι' αυτό**, **σ' αυτό**.
+**με / για / σε** may elide before a vowel: **μ' αυτόν**, **γι' αυτό**, **σ' αυτό**.
 
 ## 3. σε vs από — the direction pair
 
@@ -101,13 +101,9 @@
 
 | Greek | English |
 |---|---|
-| πεθαίνω **από** πείνα | die of hunger |
 | πιο ψηλός **από** μένα | taller than me |
 | ένα **από** τα παιδιά | one of the children |
 | περνάω **από** το κέντρο | pass through the centre |
-| **από** τηλέφωνο | by phone |
-| φτιαγμένο **από** ξύλο | made of wood |
-| γραμμένο **από** τον Καζαντζάκη | written by Kazantzakis |
 | **Από** πού είσαι; | Where are you from? |
 
 ## 8. Prepositions + weak pronouns → use the STRONG form
@@ -117,7 +113,7 @@
 | ~~για με~~ | **για μένα** |
 | ~~με σε~~ | **με σένα** |
 | ~~από τον~~ (as a pronoun) | **από αυτόν** |
-| ~~σε μας~~ | **σ' εμάς** |
+| ~~σε με~~ | **σ' εμένα** |
 
 ## 9. Drill
 

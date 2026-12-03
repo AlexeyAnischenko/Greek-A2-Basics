@@ -36,43 +36,42 @@ Everything here uses **the same two stems** you know from pages 11–11a:
 
 ⚠ **Never** an έ- augment — this is not a past tense.
 
-### Passive — endings -θώ, -θείς, -θεί, -θούμε, -θείτε, -θούν
+### -μαι verbs — endings -θώ, -θείς, -θεί, -θούμε, -θείτε, -θούν
 
-| Pronoun | Person | πλένομαι | κοιμάμαι | έρχομαι ⚠ |
+| Pronoun | Person | θυμάμαι | κοιμάμαι | έρχομαι ⚠ |
 |---|---|---|---|---|
-| **εγώ** | 1st singular | (να) πλυ**θώ** | (να) κοιμη**θώ** | (να) **έρθω** |
-| **εσύ** | 2nd singular | (να) πλυ**θείς** | (να) κοιμη**θείς** | (να) **έρθεις** |
-| **αυτός / αυτή / αυτό** | 3rd singular | (να) πλυ**θεί** | (να) κοιμη**θεί** | (να) **έρθει** |
-| **εμείς** | 1st plural | (να) πλυ**θούμε** | (να) κοιμη**θούμε** | (να) **έρθουμε** |
-| **εσείς** | 2nd plural | (να) πλυ**θείτε** | (να) κοιμη**θείτε** | (να) **έρθετε** |
-| **αυτοί / αυτές / αυτά** | 3rd plural | (να) πλυ**θούν** | (να) κοιμη**θούν** | (να) **έρθουν** |
+| **εγώ** | 1st singular | (να) θυμη**θώ** | (να) κοιμη**θώ** | (να) **έρθω** |
+| **εσύ** | 2nd singular | (να) θυμη**θείς** | (να) κοιμη**θείς** | (να) **έρθεις** |
+| **αυτός / αυτή / αυτό** | 3rd singular | (να) θυμη**θεί** | (να) κοιμη**θεί** | (να) **έρθει** |
+| **εμείς** | 1st plural | (να) θυμη**θούμε** | (να) κοιμη**θούμε** | (να) **έρθουμε** |
+| **εσείς** | 2nd plural | (να) θυμη**θείτε** | (να) κοιμη**θείτε** | (να) **έρθετε** |
+| **αυτοί / αυτές / αυτά** | 3rd plural | (να) θυμη**θούν** | (να) κοιμη**θούν** | (να) **έρθουν** |
 
-Derive it from the passive aorist: γράφτηκα→να **γραφτώ** · σκέφτηκα→να **σκεφτώ** · βρέθηκα→να **βρεθώ** · φοβήθηκα→να **φοβηθώ**
+κοιμήθηκα → να **κοιμηθώ** · θυμήθηκα → να **θυμηθώ** · λυπήθηκα → να **λυπηθώ** · ντύνομαι → θα **ντυθώ** (A2)
 
-## 2. FUTURE — θα + one of two stems
+## 2. FUTURE — θα + dependent stem
 
-| Future | Formula | Example | Meaning |
-|---|---|---|---|
-| **Simple** | **θα** + dependent | **θα γράψω** | I will write (once) |
-| **Continuous** | **θα** + present | **θα γράφω** | I will be writing / will write regularly |
+| Formula | Example | Meaning |
+|---|---|---|
+| **θα** + dependent | **θα γράψω** | I will write |
 
-| Same verb, both futures | Meaning |
+You will also read **θα + present** for something that lasts or repeats: *Η Βασιλική θα δουλεύει 3 ημέρες την εβδομάδα.* (A1) · *Η Μαρίνα θα λείπει για δύο μέρες.* (A1). Produce θα + dependent.
+
+| Example | Meaning |
 |---|---|
 | Αύριο **θα διαβάσω** το βιβλίο. | Tomorrow I'll read the book (finish it). |
-| Κάθε μέρα **θα διαβάζω** μια ώρα. | Every day I'll read for an hour. |
 | **Θα σε δω** στις 8. | I'll see you at 8. |
-| **Θα σε βλέπω** κάθε Σάββατο. | I'll be seeing you every Saturday. |
 
-| Pronoun | Person | θα + dependent | θα + present |
-|---|---|---|---|
-| **εγώ** | 1st singular | θα γράψω | θα γράφω |
-| **εσύ** | 2nd singular | θα γράψεις | θα γράφεις |
-| **αυτός / αυτή / αυτό** | 3rd singular | θα γράψει | θα γράφει |
-| **εμείς** | 1st plural | θα γράψουμε | θα γράφουμε |
-| **εσείς** | 2nd plural | θα γράψετε | θα γράφετε |
-| **αυτοί / αυτές / αυτά** | 3rd plural | θα γράψουν | θα γράφουν |
+| Pronoun | Person | θα + dependent |
+|---|---|---|
+| **εγώ** | 1st singular | θα γράψω |
+| **εσύ** | 2nd singular | θα γράψεις |
+| **αυτός / αυτή / αυτό** | 3rd singular | θα γράψει |
+| **εμείς** | 1st plural | θα γράψουμε |
+| **εσείς** | 2nd plural | θα γράψετε |
+| **αυτοί / αυτές / αυτά** | 3rd plural | θα γράψουν |
 
-⚠ **θα είμαι / θα έχω** — είμαι and έχω have no dependent form, so only one future each.
+⚠ **είμαι** and **έχω** have no dependent form: θα είμαι, θα έχω · να είμαι, να έχω.
 
 ## 3. ΝΑ — the subjunctive particle: its A2 jobs
 
@@ -84,8 +83,8 @@ Derive it from the passive aorist: γράφτηκα→να **γραφτώ** · �
 | **Suggestion / offer** | **Να** …; | **Να** σου φέρω νερό; — Shall I bring you water? |
 | **Purpose ("in order to")** | (για) **να** | Ήρθα **(για) να** σε δω. |
 | **Wish** | **Να** …! | **Να** περάσεις καλά! |
-| **Softened command** | **να** + 2nd person | **Να** προσέχεις! |
-| **Before / without** | πριν **να**, χωρίς **να** | **Πριν να** φύγεις… · **Χωρίς να** μιλήσει… |
+| **Softened command** | **να** + 2nd person | **Να** πιεις χαμομήλι! |
+| **Before / without** | **πριν** + dependent, **χωρίς να** | **Πριν** φύγεις… · **Χωρίς να** μιλήσεις… |
 | **Negative** | **να μη(ν)** | Θέλω **να μην** πας. |
 
 ### Present vs dependent after να — the same aspect logic
@@ -93,9 +92,9 @@ Derive it from the passive aorist: γράφτηκα→να **γραφτώ** · �
 | Greek | Meaning |
 |---|---|
 | Θέλω **να διαβάσω** αυτό το βιβλίο. | I want to read this book (once, all of it). |
-| Θέλω **να διαβάζω** κάθε μέρα. | I want to read every day (habitually). |
+| Προσπαθώ **να τα βλέπω** συχνά. | I try to see them often (repeated). |
 | Πρέπει **να πάρω** το φάρμακο. | I must take the medicine (now). |
-| Πρέπει **να παίρνω** το φάρμακο. | I must take the medicine (regularly). |
+| Πρέπει **να πλένεις** τα δόντια σου (κάθε μέρα). | You must brush your teeth (every day: a habit). |
 
 ## 4. Verbs & expressions that trigger να
 
@@ -113,16 +112,11 @@ Derive it from the passive aorist: γράφτηκα→να **γραφτώ** · �
 | θυμάμαι να | remember to | μου αρέσει να | I like to |
 | πάω να | go to (do) | | |
 
-## 5. ΑΣ — "let's / let me"
+## 5. ΑΣ — "let's / let him"
 
-| Greek | English |
-|---|---|
-| **Ας** πάμε! | Let's go! |
-| **Ας** φύγουμε τώρα. | Let's leave now. |
-| **Ας** το κάνω εγώ. | Let me do it. |
-| **Ας** μη μιλάμε γι' αυτό. | Let's not talk about it. |
+**Ας** + dependent = let's / let him: *Ας φωνάξουμε μερικούς φίλους.* (A1) · *Ας μου γράψει.* (A2).
 
-Also **Πάμε!** (let's go) — just the 1st plural present, very common.
+Everyday: **Πάμε!** — Let's go!
 
 ## 6. Conditionals with αν — A2 needs only the real ones
 
@@ -139,8 +133,7 @@ Also **Πάμε!** (let's go) — just the 1st plural present, very common.
 | Greek | English |
 |---|---|
 | **Θα ήθελα** ένα καφέ. | I would like a coffee. |
-| **Θα μπορούσες** να με βοηθήσεις; | Could you help me? |
-| **Θα μπορούσατε** να…; | Could you… (formal) |
+| **Μπορείτε να** με βοηθήσετε; | Can you help me? (polite) |
 
 ## 8. Drill
 
@@ -150,8 +143,7 @@ Also **Πάμε!** (let's go) — just the 1st plural present, very common.
 | I must work | Πρέπει να δουλέψω |
 | Can you help me? | Μπορείς να με βοηθήσεις; |
 | I'll write tomorrow | Θα γράψω αύριο |
-| I'll be writing every day | Θα γράφω κάθε μέρα |
-| Let's eat! | Ας φάμε! / Πάμε να φάμε! |
+| Let's go! | Πάμε! |
 | Shall I open the window? | Να ανοίξω το παράθυρο; |
 | I came to see you | Ήρθα να σε δω |
 | If I have time, I'll come | Αν έχω χρόνο, θα έρθω |

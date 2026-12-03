@@ -24,11 +24,9 @@ Use them only for emphasis or contrast: Εγώ πάω, εσύ μένεις.
 |---|---|---|
 | Normal verb | **before** the verb | **Τον** βλέπω. — I see him. |
 | With θα / να / δεν / μη | after the particle, before the verb | Θα **σε** δω. Δεν **το** ξέρω. Να **μου** πεις. |
-| **Imperative (positive)** | **after** the verb ⚠ | Δώσε **μου** το! Πες **μου**! |
-| Imperative (negative) | before (normal) | Μη **μου** το δίνεις! |
-| Two objects | **genitive then accusative** | **Μου το** έδωσε. — He gave it to me. |
-
-**Order when two weak pronouns meet: μου το, σου το, του το, μας τα, σας τις** — genitive first.
+| **Imperative (positive)** | **after** the verb ⚠ | Δείξ' **το**! Τηλεφώνησέ **της**! Πες **μου**! |
+| Imperative (negative) | before (normal) | Μην **της** τηλεφωνείς! (A2 p.60) |
+| Two objects (recognise) | genitive first | Θα **σου το** δώσω. (exam text) |
 
 ## 3. Possessive — the weak genitive, placed AFTER the noun
 
@@ -75,7 +73,7 @@ Neuter αυτό / εκείνο on its own = "this / that thing": Τι είναι
 
 | Greek | English | Declines? |
 |---|---|---|
-| **ποιος / ποια / ποιο** | who? which? | ✔ → ποιον, ποιας, ποιους… |
+| **ποιος / ποια / ποιο** | who? which? | ✔ → ποιον, ποιους… |
 | **τι** | what? | ✘ |
 | **πού** | where? | ✘ |
 | **πότε** | when? | ✘ |
@@ -83,9 +81,9 @@ Neuter αυτό / εκείνο on its own = "this / that thing": Τι είναι
 | **γιατί** | why? | ✘ |
 | **πόσος / πόση / πόσο** | how much? | ✔ |
 | **πόσοι / πόσες / πόσα** | how many? | ✔ |
-| **τίνος** | whose? | ✘ |
+| **ποιανού / ποιανής** · **τίνος** | whose? | ✔ ποιανού (m/n) / ποιανής (f); τίνος ✘ |
 
-Ποιον βλέπεις; (whom) · Τίνος είναι αυτό; (whose is this)
+Ποιον βλέπεις; (whom) · Ποιανού / Τίνος είναι αυτό; (whose is this)
 
 ## 6. Relative pronoun — at A2 you need only που
 
@@ -96,7 +94,7 @@ Neuter αυτό / εκείνο on its own = "this / that thing": Τι είναι
 | Ο άντρας **που** ήρθε. | The man who came. |
 | Το βιβλίο **που** διάβασα. | The book that I read. |
 | Η κοπέλα **που** γνώρισα. | The girl I met. |
-| Χάρηκα **που** σε είδα. | I was glad to see you. |
+| Διάβασα ένα βιβλίο **που** μου άρεσε πολύ. | I read a book that I really liked. |
 
 ⚠ **που** (relative, no accent) vs **πού** (where?, with accent).
 
@@ -125,7 +123,7 @@ Neuter αυτό / εκείνο on its own = "this / that thing": Τι είναι
 | I see him | Τον βλέπω |
 | I'll see you | Θα σε δω |
 | Give me the book! | Δώσε μου το βιβλίο! |
-| He gave it to me | Μου το έδωσε |
+| I gave him a book | Του έδωσα ένα βιβλίο |
 | my sister | η αδερφή μου |
 | this book | αυτό το βιβλίο |
 | that woman | εκείνη η γυναίκα |

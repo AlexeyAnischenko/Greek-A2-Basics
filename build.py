@@ -3,7 +3,7 @@
 
 Sources: index.md (the page-1 sheet) + grammar/*.md
 Usage:   python build.py
-Output:  index.html            single self-contained file, all 20 sheets
+Output:  index.html            single self-contained file, every sheet
          pages/NN-name.html    one file per sheet
          greek-a2.pdf          printed via headless Chrome (if found)
 
@@ -1284,7 +1284,7 @@ def make_grid_sheet():
            '<title>Greek A2 - noun endings, master grid</title>%s%s'
            '<style>%s%s</style></head><body>%s%s'
            '<h1>Greek A2 &middot; Noun endings &mdash; master grid</h1>'
-           '<p class="sub">Article and ending for every A2 declension, grouped by case.</p>'
+           '<p class="sub">Article and ending for the A2 noun types, grouped by case.</p>'
            '%s%s%s%s%s</body></html>'
            % (FAVICON, THEME_HEAD, GRID_SHEET_CSS, TAP_CSS, THEME_BTN, HOME_LINK, legend,
               render_print_grid(header, rows, order,
@@ -1373,15 +1373,14 @@ table.trick td:first-child{font-size:9.6pt}
 /* the irregular-verbs grid: one row per verb, principal parts across */
 h2 .cnt{font-weight:400; font-size:10pt; color:var(--sub)}
 table.irr{font-size:10pt}
-table.irr th:nth-child(1){width:19%}
-table.irr th:nth-child(2){width:11%}
-table.irr th:nth-child(3){width:17%}
-table.irr th:nth-child(4){width:18%}
-table.irr th:nth-child(5){width:12%}
+table.irr th:nth-child(1){width:22%}
+table.irr th:nth-child(2){width:13%}
+table.irr th:nth-child(3){width:20%}
+table.irr th:nth-child(4){width:14%}
 table.irr td:first-child{font-size:10pt}
+table.irr td:nth-child(5){font-size:8.6pt; color:var(--sub)}
+table.irr th:nth-child(6){width:12%}
 table.irr td:nth-child(6){font-size:8.6pt; color:var(--sub)}
-table.irr th:nth-child(7){width:11%}
-table.irr td:nth-child(7){font-size:8.6pt; color:var(--sub)}
 """
 
 
@@ -1541,8 +1540,9 @@ def make_adjective_grid():
         grank = next((i for i, g in enumerate(GENDERS)
                       if label_plain.endswith(g)), len(GENDERS))
         # tname before grank: the unlettered types share a trank, so sorting on
-        # the gender first would deal their rows out alternately - γλυκιά would
-        # land between ζηλιάρης and ζηλιάρικο. Within A/B/C/D tname is constant,
+        # the gender first would deal their rows out alternately, one type's
+        # feminine landing between another's masculine and neuter. Within A/B/C/D
+        # tname is constant,
         # so this only changes the rows it has to.
         return (trank, tname, grank)
 
@@ -1569,13 +1569,14 @@ def make_adjective_grid():
              '<b>The two top rows are identical, and so are the two top neuter '
              'rows</b> &mdash; A and B differ only in the feminine. &nbsp; '
              '<b>Genitive plural is -&#969;&#957; / -&#974;&#957;</b> in all three genders, '
-             'every type. &nbsp; '
+             'wherever a type has one. &nbsp; '
+             '<b>Empty cells</b> = forms KLIK A1/A2 never uses. &nbsp; '
              '<b>&#956;&#960;&#955;&#949;, &#947;&#954;&#961;&#953;, &#954;&#945;&#966;&#941;, '
              '&#961;&#959;&#950;, &#960;&#959;&#961;&#964;&#959;&#954;&#945;&#955;&#943;, '
              '&#956;&#969;&#946;</b> never agree with anything.'
              '</div>')
     doc = grid_page('Greek A2 &middot; Adjective endings &mdash; master grid',
-                    'Every A2 adjective type and gender, all three cases, both numbers.',
+                    'The A2 adjective types and genders, all three cases, both numbers.',
                     blocks, LEGEND, notes, EX_JS + ROW_TOGGLE_JS + TAP_JS)
     out = os.path.join(DIST, 'adjective-grid.html')
     io.open(out, 'w', encoding='utf-8', newline='\n').write(doc)
@@ -1646,11 +1647,11 @@ def make_verb_grid():
              '<b>Click any cell to copy it</b> as plain text — in the noun grid, click one article or the ending to take just that. &nbsp; '
              '<b>The stem is in the row label</b> (the present stem wherever the past keeps it: '
              'B1, B2, the -\u03bc\u03b1\u03b9 verbs), everything after it is in the cell, and '
-             '<b>\u03b8\u03b1 / \u03bd\u03b1 / \u03ad\u03c7\u03c9</b> are printed because '
+             '<b>\u03b8\u03b1 / \u03bd\u03b1</b> are printed because '
              'they are separate words. &nbsp; '
              '<b>Every past ending finishes in -\u03b1, -\u03b5\u03c2, -\u03b5, -\u03b1\u03bc\u03b5, '
-             '-\u03b1\u03c4\u03b5, -\u03b1\u03bd</b>; B1 / B2 put -\u03b7\u03c3- or '
-             '-\u03bf\u03cd\u03c3- in front of it. &nbsp; '
+             '-\u03b1\u03c4\u03b5, -\u03b1\u03bd</b>; B1 / B2 put -\u03b7\u03c3- '
+             'in front of it. &nbsp; '
              '<b>Never an \u03ad- augment after \u03b8\u03b1 or \u03bd\u03b1.</b>'
              '</div>')
     doc = grid_page('Greek A2 &middot; Verb endings &mdash; master grid',
@@ -1679,7 +1680,7 @@ def make_aorist_grid():
     order, outer, inner = case_order_of(header)
     notes = column_notes(header)
     families = [('Regular stems', 'Aorist '), ('Irregular stems', 'Irregular aorist'),
-                ('Passive aorist &mdash; the -μαι verbs', 'Passive aorist')]
+                ('-θηκα &mdash; κοιμάμαι, θυμάμαι, λυπάμαι', 'Passive aorist')]
     blocks = []
     trick_h, trick_r = find_table_after(md, '### The trick')
     if trick_h:
@@ -1717,11 +1718,13 @@ def make_aorist_grid():
              'stress. &nbsp; '
              '<b>3rd plural in -αν</b>; the spoken -ανε '
              '(έγραψανε, '
-             'γράψανε) is just as correct.'
+             'γράψανε) is just as correct. &nbsp; '
+             '<b>Fixed forms</b> you will meet: Χάρηκα! (nice to meet you), φάνηκε, '
+             'παντρεύτηκε.'
              '</div>')
     doc = grid_page('Greek A2 &middot; Aorist &mdash; master grid',
-                    'Every A2 aorist pattern &mdash; regular, irregular and passive '
-                    '&mdash; all six persons, whole words.',
+                    'Every A2 aorist pattern &mdash; regular, irregular and the three '
+                    '-θηκα verbs &mdash; all six persons, whole words.',
                     ''.join(blocks), PERSON_LEGEND, notes, EX_JS + GRID_JS + TAP_JS)
     out = os.path.join(DIST, 'aorist-grid.html')
     io.open(out, 'w', encoding='utf-8', newline='\n').write(doc)
@@ -1753,22 +1756,30 @@ def make_irregular_grid():
             continue
         rows.append(cells)
     inner = [u'Present · εγώ, εσύ, αυτός', 'Meaning',
-             u'Past simple · εγώ, εμείς', u'Past continuous · εγώ, εμείς',
-             'Future', 'Watch out']
+             u'Past simple · εγώ, εμείς', 'Future', 'Watch out']
+    # the columns are picked by name: KLIK A1 / A2 teach no past continuous, so a
+    # 'past continuous' column in the TSV (irregulardeck.py writes one) is not shown
+    cols = ['present', 'meaning', 'past simple', 'future', 'note']
+    missing = [c for c in ['group'] + cols if c not in header]
+    if missing:
+        print('irreg  : skipped - irregular-verbs.tsv has no %s column' % ', '.join(missing))
+        return None
+    rows = [dict(zip(header, r)) for r in rows]
     # one A-Z table: sorted on the first present form, accents and bold ignored;
     # the group the verb used to be filed under is kept as the last column
     pattern = dict((k, t.split(u' — ', 1)[0]) for k, t in groups)
-    unknown = [r for r in rows if r[0] not in pattern]
+    unknown = [r for r in rows if r['group'] not in pattern]
     if unknown:
         print('irreg  : WARNING - %d rows matched no group' % len(unknown))
 
     def az(r):
-        w = r[1].replace('*', '').split(u'·')[0].strip().lower()
+        w = r['present'].replace('*', '').split(u'·')[0].strip().lower()
         bare = ''.join(c for c in unicodedata.normalize('NFD', w)
                        if not unicodedata.combining(c)).replace(u'ς', u'σ')
         return (bare, w)
 
-    part = [r[1:6] + r[7:] + [pattern.get(r[0], '')] for r in sorted(rows, key=az)]
+    part = [[r.get(c, '') for c in cols] + [pattern.get(r['group'], '')]
+            for r in sorted(rows, key=az)]
     blocks = render_band_grid(inner + ['Pattern'], part, cls='irr')
     notes = ('<div class="notes">'
              '<b>Bold</b> = the irregular form, the one to learn. Plain = it follows the '
@@ -1781,7 +1792,7 @@ def make_irregular_grid():
              '</div>')
     doc = grid_page('Greek A2 &middot; Irregular verbs &mdash; past and future',
                     '%d verbs from the KLIK A1 + A2 books and the A2 exam papers whose past '
-                    'simple, past continuous or future cannot be built by rule, A to Z.' % len(rows),
+                    'simple or future cannot be built by rule, A to Z.' % len(rows),
                     blocks, '', notes, TAP_JS)
     out = os.path.join(DIST, 'irregular-grid.html')
     io.open(out, 'w', encoding='utf-8', newline='\n').write(doc)
@@ -1791,10 +1802,10 @@ def make_irregular_grid():
 
 
 def make_core_grid():
-    """core-verbs-grid.html: the 9 irregular imperfects of sheet 9c plus the 11
-    next most common irregular verbs - present, past simple, past continuous and
-    future in all six persons. The data is generated by
-    LangCards/tools/irregulardeck.py into grammar/data/core-verbs.tsv."""
+    """core-verbs-grid.html: the 20 most common irregular verbs of KLIK A1 / A2 -
+    present, past simple and future in all six persons. The data is generated by
+    LangCards/tools/irregulardeck.py into grammar/data/core-verbs.tsv; KLIK A1 /
+    A2 teach no past continuous, so a 'past cont6' column there is not shown."""
     src = os.path.join(BASE, 'grammar', 'data', 'core-verbs.tsv')
     if not os.path.isfile(src):
         print('core   : skipped - no core-verbs.tsv')
@@ -1822,16 +1833,14 @@ def make_core_grid():
         return '<td%s>%s</td>' % (' class="irr"' if irr else '', ''.join(lines))
 
     out = ['<table class="core"><thead><tr><th>Verb</th><th>Present</th>'
-           '<th>Past simple</th><th>Past continuous</th><th>Future</th></tr></thead><tbody>']
+           '<th>Past simple</th><th>Future</th></tr></thead><tbody>']
     for r in rows:
-        star = r['sheet9c'] == '1'
-        out.append('<tr%s>' % (' class="s9c"' if star else ''))
-        out.append('<th class="verb">%s%s<div class="mean">%s</div><div class="note">%s</div></th>'
-                   % (html.escape(r['present']), u' <span class="star">★</span>' if star else '',
-                      html.escape(r['meaning']), html.escape(r['note'])))
+        out.append('<tr>')
+        out.append('<th class="verb">%s<div class="mean">%s</div><div class="note">%s</div></th>'
+                   % (html.escape(r['present']), html.escape(r['meaning']),
+                      html.escape(r.get('note', ''))))
         out.append(cell(r['present6'], r['pres_irr'] == '1'))
         out.append(cell(r['past simple6'], True))
-        out.append(cell(r['past cont6'], r['imp_irr'] == '1'))
         out.append(cell(r['future6'], r['fut_irr'] == '1', fut=True))
         out.append('</tr>')
     out.append('</tbody></table>')
@@ -1845,22 +1854,18 @@ def make_core_grid():
            'table.core td.irr{font-weight:700}'
            'table.core td.none{color:var(--sub)}'
            'table.core td.none .why{font-size:8.4pt}'
-           'table.core tr.s9c th.verb{box-shadow:inset 4px 0 0 #e0a030}'
-           'table.core .star{color:#e0a030}'
            'tr{break-inside:avoid}'
            '</style>')
     notes = ('<div class="notes">'
              u'Each cell: εγώ, εσύ, αυτός, then εμείς, εσείς, αυτοί. '
              '<b>Bold</b> = that tense is irregular, learn it by heart; plain = it follows the '
-             u'rules. <span class="star">★</span> = one of the 9 irregular past continuous forms '
-             'of <a href="pages/09c-imperfect.html">sheet 9c</a>. '
+             'rules. '
              'Ordered by how common the verb is in spoken Greek. '
              '<b>Click any cell to copy it.</b>'
              '</div>')
-    doc = grid_page('Greek A2 &middot; 20 core irregular verbs &mdash; all four tenses',
-                    'The 9 irregular past continuous forms of sheet 9c plus the 11 next most '
-                    'common irregular verbs: present, past simple, past continuous and future, '
-                    'all six persons.',
+    doc = grid_page('Greek A2 &middot; 20 core irregular verbs &mdash; present, past, future',
+                    'The 20 most common irregular verbs of KLIK A1/A2: present, past simple '
+                    'and future, all six persons.',
                     css + ''.join(out), '', notes, TAP_JS)
     out_path = os.path.join(DIST, 'core-verbs-grid.html')
     io.open(out_path, 'w', encoding='utf-8', newline='\n').write(doc)
@@ -1869,9 +1874,10 @@ def make_core_grid():
     return out_path
 
 
-# The past endings by verb group, as on the tutor's "Endings for past tenses"
-# handout: one column pair (past simple, past continuous) per group, one row
-# per person. Each cell: the ending(s) and a whole word for each.
+# The past simple endings by verb group, from the tutor's "Endings for past
+# tenses" handout (its past continuous half is left out - KLIK A1 / A2 do not
+# teach that tense): one column per group, one row per person. Each cell: the
+# ending(s) and a whole word for each.
 PAST_ENDINGS = [
     # (group key, title, example verbs)
     ('a', u'A group', u'ανοίγω'),
@@ -1879,41 +1885,39 @@ PAST_ENDINGS = [
     ('b2', u'B2 group', u'οδηγώ, μπορώ'),
     ('irr', u'Irregular verbs', u'λέω'),
 ]
-# per person: {group: (past simple pairs, past continuous pairs)}; a pair is
-# (ending, example); several pairs in a cell are alternatives
+# per person: {group: past simple pairs}; a pair is (ending, example); several
+# pairs in a cell are alternatives
 PAST_ROWS = [
     (u'εγώ', {
-        'a':   ([(u'-α', u'άνοιξα')], [(u'-α', u'άνοιγα')]),
-        'b1':  ([(u'-ησα', u'ρώτησα'), (u'-ασα', u'γέλασα')], [(u'-ούσα', u'ρωτούσα, γελούσα')]),
-        'b2':  ([(u'-ησα', u'οδήγησα'), (u'-εσα', u'μπόρεσα')], [(u'-ούσα', u'οδηγούσα, μπορούσα')]),
-        'irr': ([(u'-α', u'είπα')], [(u'-α', u'έλεγα')])}),
+        'a':   [(u'-α', u'άνοιξα')],
+        'b1':  [(u'-ησα', u'ρώτησα'), (u'-ασα', u'γέλασα')],
+        'b2':  [(u'-ησα', u'οδήγησα'), (u'-εσα', u'μπόρεσα')],
+        'irr': [(u'-α', u'είπα')]}),
     (u'εσύ', {
-        'a':   ([(u'-ες', u'άνοιξες')], [(u'-ες', u'άνοιγες')]),
-        'b1':  ([(u'-ησες', u'ρώτησες'), (u'-ασες', u'γέλασες')], [(u'-ούσες', u'ρωτούσες, γελούσες')]),
-        'b2':  ([(u'-ησες', u'οδήγησες'), (u'-εσες', u'μπόρεσες')], [(u'-ούσες', u'οδηγούσες, μπορούσες')]),
-        'irr': ([(u'-ες', u'είπες')], [(u'-ες', u'έλεγες')])}),
+        'a':   [(u'-ες', u'άνοιξες')],
+        'b1':  [(u'-ησες', u'ρώτησες'), (u'-ασες', u'γέλασες')],
+        'b2':  [(u'-ησες', u'οδήγησες'), (u'-εσες', u'μπόρεσες')],
+        'irr': [(u'-ες', u'είπες')]}),
     (u'αυτός', {
-        'a':   ([(u'-ε', u'άνοιξε')], [(u'-ε', u'άνοιγε')]),
-        'b1':  ([(u'-ησε', u'ρώτησε'), (u'-ασε', u'γέλασε')], [(u'-ούσε', u'ρωτούσε, γελούσε')]),
-        'b2':  ([(u'-ησε', u'οδήγησε'), (u'-εσε', u'μπόρεσε')], [(u'-ούσε', u'οδηγούσε, μπορούσε')]),
-        'irr': ([(u'-ε', u'είπε')], [(u'-ε', u'έλεγε')])}),
+        'a':   [(u'-ε', u'άνοιξε')],
+        'b1':  [(u'-ησε', u'ρώτησε'), (u'-ασε', u'γέλασε')],
+        'b2':  [(u'-ησε', u'οδήγησε'), (u'-εσε', u'μπόρεσε')],
+        'irr': [(u'-ε', u'είπε')]}),
     (u'εμείς', {
-        'a':   ([(u'-αμε', u'ανοίξαμε')], [(u'-αμε', u'ανοίγαμε')]),
-        'b1':  ([(u'-ήσαμε', u'ρωτήσαμε'), (u'-άσαμε', u'γελάσαμε')], [(u'-ούσαμε', u'ρωτούσαμε, γελούσαμε')]),
-        'b2':  ([(u'-ήσαμε', u'οδηγήσαμε'), (u'-έσαμε', u'μπορέσαμε')], [(u'-ούσαμε', u'οδηγούσαμε, μπορούσαμε')]),
-        'irr': ([(u'-αμε', u'είπαμε')], [(u'-αμε', u'λέγαμε')])}),
+        'a':   [(u'-αμε', u'ανοίξαμε')],
+        'b1':  [(u'-ήσαμε', u'ρωτήσαμε'), (u'-άσαμε', u'γελάσαμε')],
+        'b2':  [(u'-ήσαμε', u'οδηγήσαμε'), (u'-έσαμε', u'μπορέσαμε')],
+        'irr': [(u'-αμε', u'είπαμε')]}),
     (u'εσείς', {
-        'a':   ([(u'-ατε', u'ανοίξατε')], [(u'-ατε', u'ανοίγατε')]),
-        'b1':  ([(u'-ήσατε', u'ρωτήσατε'), (u'-άσατε', u'γελάσατε')], [(u'-ούσατε', u'ρωτούσατε, γελούσατε')]),
-        'b2':  ([(u'-ήσατε', u'οδηγήσατε'), (u'-έσατε', u'μπορέσατε')], [(u'-ούσατε', u'οδηγούσατε, μπορούσατε')]),
-        'irr': ([(u'-ατε', u'είπατε')], [(u'-ατε', u'λέγατε')])}),
+        'a':   [(u'-ατε', u'ανοίξατε')],
+        'b1':  [(u'-ήσατε', u'ρωτήσατε'), (u'-άσατε', u'γελάσατε')],
+        'b2':  [(u'-ήσατε', u'οδηγήσατε'), (u'-έσατε', u'μπορέσατε')],
+        'irr': [(u'-ατε', u'είπατε')]}),
     (u'αυτοί', {
-        'a':   ([(u'-αν', u'άνοιξαν'), (u'-ανε', u'ανοίξανε')], [(u'-αν', u'άνοιγαν'), (u'-ανε', u'ανοίγανε')]),
-        'b1':  ([(u'-ησαν', u'ρώτησαν'), (u'-ήσανε', u'ρωτήσανε'), (u'-ασαν', u'γέλασαν'), (u'-άσανε', u'γελάσανε')],
-                [(u'-ούσαν', u'ρωτούσαν, γελούσαν'), (u'-ούσανε', u'ρωτούσανε, γελούσανε')]),
-        'b2':  ([(u'-ησαν', u'οδήγησαν'), (u'-ήσανε', u'οδηγήσανε'), (u'-εσαν', u'μπόρεσαν'), (u'-έσανε', u'μπορέσανε')],
-                [(u'-ούσαν', u'οδηγούσαν, μπορούσαν'), (u'-ούσανε', u'οδηγούσανε, μπορούσανε')]),
-        'irr': ([(u'-αν', u'είπαν'), (u'-ανε', u'είπανε')], [(u'-αν', u'έλεγαν'), (u'-ανε', u'λέγανε')])}),
+        'a':   [(u'-αν', u'άνοιξαν'), (u'-ανε', u'ανοίξανε')],
+        'b1':  [(u'-ησαν', u'ρώτησαν'), (u'-ήσανε', u'ρωτήσανε'), (u'-ασαν', u'γέλασαν'), (u'-άσανε', u'γελάσανε')],
+        'b2':  [(u'-ησαν', u'οδήγησαν'), (u'-ήσανε', u'οδηγήσανε'), (u'-εσαν', u'μπόρεσαν'), (u'-έσανε', u'μπορέσανε')],
+        'irr': [(u'-αν', u'είπαν'), (u'-ανε', u'είπανε')]}),
 ]
 
 
@@ -1978,30 +1982,25 @@ def make_irregular_list():
 
 
 def make_past_endings_grid():
-    """past-endings-grid.html: past simple and past continuous endings for the
-    A, B1, B2 groups and the irregular verbs, all six persons."""
+    """past-endings-grid.html: past simple endings for the A, B1, B2 groups and
+    the irregular verbs, all six persons."""
     def cell(pairs):
         return '<td>%s</td>' % ''.join(
             '<div><b>%s</b> <span class="ex">%s</span></div>' % (html.escape(e), html.escape(x))
             for e, x in pairs)
 
-    out = ['<table class="pend"><thead><tr><th rowspan="2"></th>']
+    out = ['<table class="pend"><thead><tr><th></th>']
     for key, title, ex in PAST_ENDINGS:
-        out.append('<th colspan="2" class="g-%s">%s <span class="ex">(e.g. %s)</span></th>'
+        out.append('<th class="g-%s">%s <span class="ex">(e.g. %s)</span></th>'
                    % (key, html.escape(title), html.escape(ex)))
-    out.append('</tr><tr>')
-    for key, _, _ in PAST_ENDINGS:
-        out.append('<th class="t g-%s">Past simple</th><th class="t g-%s">Past continuous</th>'
-                   % (key, key))
     out.append('</tr></thead><tbody>')
     for k, (pron, cells) in enumerate(PAST_ROWS):
         if k in (0, 3):
-            out.append('<tr class="sep"><th colspan="9">%s</th></tr>'
-                       % ('Singular' if k == 0 else 'Plural'))
+            out.append('<tr class="sep"><th colspan="%d">%s</th></tr>'
+                       % (len(PAST_ENDINGS) + 1, 'Singular' if k == 0 else 'Plural'))
         out.append('<tr><th class="pron">%s</th>' % html.escape(pron))
         for key, _, _ in PAST_ENDINGS:
-            simple, cont = cells[key]
-            out.append(cell(simple) + cell(cont))
+            out.append(cell(cells[key]))
         out.append('</tr>')
     out.append('</tbody></table>')
     css = ('<style>'
@@ -2010,7 +2009,6 @@ def make_past_endings_grid():
            'table.pend td div+div{margin-top:3px}'
            'table.pend .ex{font-weight:400;color:var(--sub)}'
            'table.pend th.pron{text-align:left;white-space:nowrap;width:4%}'
-           'table.pend th.t{font-weight:400;font-size:9pt}'
            'table.pend tr.sep th{text-align:left;font-size:9pt;color:var(--sub);'
            'text-transform:uppercase;letter-spacing:.05em}'
            'table.pend th.g-a{box-shadow:inset 0 -3px 0 #e8c400}'
@@ -2021,16 +2019,16 @@ def make_past_endings_grid():
     notes = ('<div class="notes">'
              u'<b>A group</b>: -ω verbs with the stress before the ending (ανοίγω, γράφω); '
              u'the past simple takes the ψ / ξ / σ of the '
-             '<a href="aorist-grid.html">aorist grid</a>, the past continuous keeps the present stem. '
-             u'<b>B1</b>: -άω verbs; <b>B2</b>: -ώ verbs - both take -ούσα in the past continuous. '
+             '<a href="aorist-grid.html">aorist grid</a>. '
+             u'<b>B1</b>: -άω verbs; <b>B2</b>: -ώ verbs. '
              u'<b>Irregular</b>: the endings are the A ones, the stem changes - see the '
              '<a href="core-verbs-grid.html">20 core irregular verbs</a> and the '
              '<a href="irregular-grid.html">full irregular list</a>. '
              u'3rd plural: -αν and the spoken -ανε are both correct. '
              '<b>Click any cell to copy it.</b>'
              '</div>')
-    doc = grid_page('Greek A2 &middot; Past endings by verb group',
-                    'Past simple and past continuous endings for the A, B1 and B2 groups and the '
+    doc = grid_page('Greek A2 &middot; Past simple endings by verb group',
+                    'Past simple endings for the A, B1 and B2 groups and the '
                     'irregular verbs, all six persons, a whole word for every ending.',
                     css + ''.join(out), '', notes, TAP_JS)
     path = os.path.join(DIST, 'past-endings-grid.html')
@@ -2099,8 +2097,8 @@ def make_mega_grid():
         'number &mdash; never the letters.'
         '</div>')
     doc = grid_page('Greek A2 &middot; Nouns and adjectives &mdash; one grid',
-                    'Every declension and every adjective type, side by side, '
-                    'banded by gender.',
+                    'The A2 noun and adjective types, side by side, banded by gender. '
+                    'Empty cells = forms KLIK A1/A2 never uses.',
                     grid, LEGEND, notes, EX_JS + TAP_JS)
     out = os.path.join(DIST, 'mega-grid.html')
     io.open(out, 'w', encoding='utf-8', newline='\n').write(doc)

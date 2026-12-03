@@ -42,9 +42,8 @@ simply learn them as **vocabulary**.
 
 | Verb — the action happened | Adjective — the state now |
 |---|---|
-| **Κουράστηκα** χθες. (I got tired) | **Είμαι κουρασμένος.** (I am tired) |
 | **Παντρεύτηκε** πέρσι. (she got married) | **Είναι παντρεμένη.** (she is married) |
-| Τα πιάτα **πλύθηκαν**. (they got washed) | Τα πιάτα **είναι πλυμένα.** (they are clean) |
+| **Χώρισα.** (I got divorced) | **Είμαι χωρισμένος / -η.** (I am divorced) |
 | Το μαγαζί **έκλεισε** στις 8. (it closed at 8) | Το μαγαζί **είναι κλειστό.** (it is closed) |
 
 ## 5. Watch the stress and the spelling
@@ -52,14 +51,14 @@ simply learn them as **vocabulary**.
 | Verb | Adjective |
 |---|---|
 | κουράζομαι | κουρασ**μένος** |
-| πληρώνω | πληρω**μένος** |
-| γράφω | γραμ**μένος** |
-| πλένω | πλυ**μένος** |
-| χαλάω | χαλασ**μένος** |
-| ντύνομαι | ντυ**μένος** |
+| παντρεύομαι | παντρε**μένος** |
+| χωρίζω | χωρισ**μένος** |
+| αγαπάω | αγαπη**μένος** |
+| ευχαριστώ | ευχαριστη**μένος** |
+| καλώ | καλεσ**μένος** |
 
-⚠ **κλειστός** and **ανοιχτός** are the everyday words for closed / open — use these, not
-κλεισμένος / ανοιγμένος.
+⚠ **κλειστός / ανοιχτός** are the usual words for closed / open (the KLIK glossary also lists
+κλεισμένος, for a door).
 
 ## 6. Drill
 

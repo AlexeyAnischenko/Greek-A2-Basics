@@ -19,15 +19,13 @@ Order: **δεν / να / θα / ας / μη** → **weak pronouns** → **verb**
 | Sentence | Breakdown |
 |---|---|
 | **Δεν το** ξέρω. | δεν + το + verb |
-| **Θα σου το** πω. | θα + σου + το + verb |
-| **Να μη μας** το δώσεις. | να + μη + μας + το + verb |
+| **Θα σου** πω. | θα + σου + verb |
+| **Να μην το** πεις. | να + μην + το + verb |
 | **Δεν θα σε** δω. | δεν + θα + σε + verb |
-| **Δεν του το** έχω πει. | δεν + του + το + έχω + invariable |
-
-**Two pronouns: genitive before accusative** — μου το, σου το, του τη, μας τα, σας τους.
+| **Δεν τον** είδα. | δεν + τον + verb |
 
 ⚠ The **only** exception: after a **positive imperative** the pronouns go **after** the verb
-(Δώσε **μου το**!) — see page 14.
+(Δείξ' **το**! Τηλεφώνησέ **της**!) — see page 14.
 
 ## 3. Negation
 
@@ -154,14 +152,14 @@ Order: **demonstrative → article → adjective → NOUN → possessive**
 | Prompt | Answer |
 |---|---|
 | I don't know it | Δεν το ξέρω |
-| I'll tell you it | Θα σου το πω |
+| I'll tell you | Θα σου πω |
 | Don't tell me! | Μη μου λες! |
-| I haven't seen him | Δεν τον έχω δει |
+| I didn't see him | Δεν τον είδα |
 | Nobody came | Κανένας δεν ήρθε / Δεν ήρθε κανένας |
 | I never eat meat | Δεν τρώω ποτέ κρέας |
 | Where are you from? | Από πού είσαι; |
 | Whose is this? | Τίνος είναι αυτό; |
 | this big house of mine | αυτό το μεγάλο σπίτι μου |
 | There are many problems | Υπάρχουν πολλά προβλήματα |
-| Give it to me! | Δώσε μού το! |
+| Phone her! | Τηλεφώνησέ της! |
 | I want you not to go | Θέλω να μην πας |

@@ -37,7 +37,7 @@
 | Written | Sound | Example |
 |---|---|---|
 | αι | e | και (ke) = and |
-| ει, οι, υι | i | είναι, οίκος |
+| ει, οι, υι | i | είναι, οικογένεια |
 | ου | u | πού (pu) = where |
 | αυ | af / av | αυτός (aftós), αύριο (ávrio) |
 | ευ | ef / ev | ευχαριστώ (efharistó), Ευρώπη (Evrópi) |
@@ -62,7 +62,7 @@
 |---|---|
 | Every word of 2+ syllables | has **exactly one** written accent: μαμά, τραπέζι |
 | One-syllable words | no accent… |
-| …**except** | πού (where?), πώς (how?), τί/τι, ή (or), πιό/πιο to disambiguate |
+| …**except** | πού, πώς (questions), ή (or) |
 | Stress position | only on one of the **last three** syllables |
 | Stress **moves** | άνθρωπος → ανθρώπου; μάθημα → μαθήματα (see Nouns, p. 4) |
 | Diaeresis ¨ | splits a digraph: παϊδάκι = pa-i-, not pe- |

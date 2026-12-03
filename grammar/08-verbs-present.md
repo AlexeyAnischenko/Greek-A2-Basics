@@ -11,18 +11,17 @@ The present covers both English "I write" and "I am writing".
 | **B1** | **-άω / -ώ** | on the **ending** | αγαπ**άω** / αγαπ**ώ** |
 | **B2** | **-ώ** (never -άω) | on the **ending** | μπορ**ώ** |
 
-## Master grid — every ending, every tense ⚠ the overview for pages 10–13
+## Master grid — every ending, every tense ⚠ the overview for pages 10–12
 
 Same shape as the noun grid on page 4 and the adjective grid on page 7: **one row per tense and
 group**, the three persons across the top, each split into singular and plural. The cell holds the
-**ending** — the stem that goes in front of it is named in the row label, and **θα / να / έχω** are
+**ending** — the stem that goes in front of it is named in the row label, and **θα / να** are
 printed in the cell because they are separate words you have to say. Hover a cell (or tap it) for a
 sentence that uses exactly that form.
 
 Rows are banded and grouped by tense family: **present** amber, **past** rose, **future and
-subjunctive** cyan. The tenses themselves are taught on **pages 11–11c** (past), **page 12**
-(future & να) and **page 13** (perfect) — this grid is for reciting, not for meeting them
-the first time.
+subjunctive** cyan. The tenses themselves are taught on **pages 11–11b** (past) and **page 12**
+(future & να) — this grid is for reciting, not for meeting them the first time.
 
 ### Active voice
 
@@ -35,28 +34,21 @@ the first time.
 | **Aorist · B1** αγάπησα · stem αγαπ- · ⚠ a few take -ασα / -εσα: γέλασα, φόρεσα | **-ησα** | **-ησες** | **-ησε** | **-ήσαμε** | **-ήσατε** | **-ησαν / -ήσανε** |
 | **Aorist · B2** οδήγησα · stem οδηγ- · ⚠ a few take -εσα: μπόρεσα, κάλεσα | **-ησα** | **-ησες** | **-ησε** | **-ήσαμε** | **-ήσατε** | **-ησαν / -ήσανε** |
 | **Future simple** θα γράψω · θα + dependent stem | θα **-ω** | θα **-εις** | θα **-ει** | θα **-ουμε** | θα **-ετε** | θα **-ουν** |
-| **Imperfect · A** έγραφα · stem (έ)γραφ- | **-α** | **-ες** | **-ε** | **-αμε** | **-ατε** | **-αν / -ανε** |
-| **Imperfect · B1 / B2** αγαπούσα · stem αγαπ- | **-ούσα** | **-ούσες** | **-ούσε** | **-ούσαμε** | **-ούσατε** | **-ούσαν / -ούσανε** |
-| **Perfect** έχω γράψει · frozen -ει | **έχω** γράψει | **έχεις** γράψει | **έχει** γράψει | **έχουμε** γράψει | **έχετε** γράψει | **έχουν** γράψει |
-| **Future continuous** θα γράφω · θα + present stem | θα **-ω** | θα **-εις** | θα **-ει** | θα **-ουμε** | θα **-ετε** | θα **-ουν** |
 | **Subjunctive** να γράψω · να + dependent stem | να **-ω** | να **-εις** | να **-ει** | να **-ουμε** | να **-ετε** | να **-ουν** |
+
+θα + present (θα δουλεύει = will be working) turns up in a few KLIK reading texts but is not taught
+at A2: always use θα + the dependent form.
 
 ### Passive / mediopassive voice
 
 | Tense & group | 1st singular | 2nd singular | 3rd singular | 1st plural | 2nd plural | 3rd plural |
 |---|---|---|---|---|---|---|
-| **Present · A** πλένομαι · stem πλεν- | **-ομαι** | **-εσαι** | **-εται** | **-όμαστε** | **-εστε** | **-ονται** |
-| **Present · B1** αγαπιέμαι · stem αγαπ- | **-ιέμαι** | **-ιέσαι** | **-ιέται** | **-ιόμαστε** | **-ιέστε** | **-ιούνται** |
+| **Present · A** κάθομαι · stem κάθ- | **-ομαι** | **-εσαι** | **-εται** | **-όμαστε** | **-εστε** | **-ονται** |
 | **Present · B2** κοιμάμαι · stem κοιμ- | **-άμαι** | **-άσαι** | **-άται** | **-όμαστε** | **-άστε** | **-ούνται** |
 | **έρχομαι** present ⚠ irregular | έρχ**ομαι** | έρχ**εσαι** | έρχ**εται** | ερχ**όμαστε** | έρχ**εστε** | έρχ**ονται** |
-| **Aorist · A** πλύθηκα · stem πλυ- | **-θηκα** | **-θηκες** | **-θηκε** | **-θήκαμε** ⚠ | **-θήκατε** ⚠ | **-θηκαν** |
-| **Aorist · B2** κοιμήθηκα · stem κοιμ- | **-ήθηκα** | **-ήθηκες** | **-ήθηκε** | **-ηθήκαμε** ⚠ | **-ηθήκατε** ⚠ | **-ήθηκαν** |
+| **Aorist** κοιμήθηκα · stem κοιμ- · only κοιμάμαι, θυμάμαι, λυπάμαι (KLIK A2 p.35) | **-ήθηκα** | **-ήθηκες** | **-ήθηκε** | **-ηθήκαμε** ⚠ | **-ηθήκατε** ⚠ | **-ήθηκαν** |
 | **έρχομαι** aorist ⚠ active endings | ήρθ**α** | ήρθ**ες** | ήρθ**ε** | ήρθ**αμε** | ήρθ**ατε** | ήρθ**αν** |
-| **Future / subjunctive** θα / να πλυθώ | θα / να **-θώ** | θα / να **-θείς** | θα / να **-θεί** | θα / να **-θούμε** | θα / να **-θείτε** | θα / να **-θούν** |
-| **Imperfect · A** πλενόμουν · stem πλεν- | **-όμουν** | **-όσουν** | **-όταν** | **-όμασταν** | **-όσασταν** | **-ονταν** |
-| **Imperfect · B2** κοιμόμουν · stem κοιμ- | **-όμουν** | **-όσουν** | **-όταν** | **-όμασταν** | **-όσασταν** | **-όνταν** |
-| **έρχομαι** imperfect ⚠ irregular | ερχ**όμουν** | ερχ**όσουν** | ερχ**όταν** | ερχ**όμασταν** | ερχ**όσασταν** | έρχ**ονταν** |
-| **Perfect** έχω πλυθεί · frozen -θεί | **έχω** πλυθεί | **έχεις** πλυθεί | **έχει** πλυθεί | **έχουμε** πλυθεί | **έχετε** πλυθεί | **έχουν** πλυθεί |
+| **Future / subjunctive** θα / να κοιμηθώ (θυμηθώ, λυπηθώ) | θα / να **-ηθώ** | θα / να **-ηθείς** | θα / να **-ηθεί** | θα / να **-ηθούμε** | θα / να **-ηθείτε** | θα / να **-ηθούν** |
 
 ### είμαι and έχω — the two with no dependent stem
 
@@ -72,24 +64,20 @@ endings: there is nothing to strip off.
 | **είμαι** future | θα είμαι | θα είσαι | θα είναι | θα είμαστε | θα είστε | θα είναι |
 | **έχω** future | θα έχω | θα έχεις | θα έχει | θα έχουμε | θα έχετε | θα έχουν |
 
+Fixed past forms you will meet: θα ήθελα (I would like), ήξερα (I knew), έπρεπε (I had to),
+υπήρχε (there was).
+
 What the grid shows at a glance:
 
 | Pattern | Where it holds |
 |---|---|
-| Every past ending **finishes in** -α, -ες, -ε, -αμε, -ατε, -αν | B1 / B2 put **-ησ-** (past simple) or **-ούσ-** (past continuous) in front of it; group A changes the stem instead (γράφ- → έγραψ-) |
+| Every past ending **finishes in** -α, -ες, -ε, -αμε, -ατε, -αν | B1 / B2 put **-ησ-** in front of it; group A changes the stem instead (γράφ- → έγραψ-) |
 | The whole cyan band is **one set of endings**: -ω, -εις, -ει, -ουμε, -ετε, -ουν | θα and να take present-tense endings, on either stem |
-| So underneath there are **two ending sets**, not six | -α… for the past, -ω… for θα and να; -ησ-, -ούσ-, -θηκ- are what goes in front |
-| θα + dependent vs θα + present | the only difference is aspect: once (θα γράψω) vs repeatedly (θα γράφω) |
+| So underneath there are **two ending sets**, not six | -α… for the past, -ω… for θα and να; -ησ- and -ηθηκ- (κοιμήθηκα) are what goes in front |
 | **Never an έ- augment after θα or να** | θα γράψω, not ~~θα έγραψα~~ — the augment belongs to the past alone |
 | The **1st and 2nd plural lose the έ-** | γράψαμε, γράψατε — three syllables already carry the stress |
-| The perfect conjugates **only έχω** | the second word is frozen: έχω / έχεις / έχει γράψει |
-| Passive 1st plural is **-όμαστε** now, **-όμασταν** in the past | the one ending you will reach for wrongly |
-| Passive aorist shifts the stress in the plural | πλύθηκα but πλυ**θή**καμε ⚠ |
+| Passive aorist shifts the stress in the plural | κοιμήθηκα but κοιμη**θή**καμε ⚠ |
 | **είμαι / έχω** have no aorist and no dependent | one past each (ήμουν, είχα), one future each (θα είμαι, θα έχω) |
-
-⚠ The **passive imperfect** (πλενόμουν, ερχόμουν) is the one paradigm on this grid that has no
-table of its own on pages 11–13. It is here because ερχόμουν, καθόμουν and κοιμόμουν come up
-constantly when you tell a story in the past.
 
 ## 1. ACTIVE VOICE (Ενεργητική φωνή)
 
@@ -150,34 +138,34 @@ constantly when you tell a story in the past.
 | **ζω** (live) | ζω, ζεις, ζει, ζούμε, ζείτε, ζουν |
 | **ακούω** (hear) | ακούω, ακούς, ακούει, ακούμε, ακούτε, ακούν(ε) |
 | **κάνω** (do / make) | regular A, but irregular aorist (έκανα) |
-| **ξέρω** (know) | regular A, ⚠ **no aorist** — only the imperfect ήξερα |
+| **ξέρω** (know) | regular A, ⚠ one past only: **ήξερα** (I knew) |
 
 ## 2. PASSIVE / MEDIOPASSIVE VOICE (Παθητική φωνή)
 
-Used for the reflexive ("I wash myself") and for many verbs that are
+Used for the reflexive ("I get dressed" = ντύνομαι) and for many verbs that are
 **passive-only** (deponent): κοιμάμαι, έρχομαι, κάθομαι, σκέφτομαι.
 
 ### Side-by-side master table
 
-| Pronoun | Person | **A** πλένομαι (wash oneself) | **B1** αγαπιέμαι (be loved) | **B2** κοιμάμαι (sleep) |
-|---|---|---|---|---|
-| **εγώ** | 1st singular | πλέν**ομαι** | αγαπ**ιέμαι** | κοιμ**άμαι** / κοιμ**ούμαι** |
-| **εσύ** | 2nd singular | πλέν**εσαι** | αγαπ**ιέσαι** | κοιμ**άσαι** |
-| **αυτός / αυτή / αυτό** | 3rd singular | πλέν**εται** | αγαπ**ιέται** | κοιμ**άται** |
-| **εμείς** | 1st plural | πλεν**όμαστε** | αγαπ**ιόμαστε** | κοιμ**όμαστε** |
-| **εσείς** | 2nd plural | πλέν**εστε** | αγαπ**ιέστε** | κοιμ**άστε** |
-| **αυτοί / αυτές / αυτά** | 3rd plural | πλέν**ονται** | αγαπ**ιούνται** | κοιμ**ούνται** |
+| Pronoun | Person | **A** κάθομαι (sit) | **B2** κοιμάμαι (sleep) |
+|---|---|---|---|
+| **εγώ** | 1st singular | κάθ**ομαι** | κοιμ**άμαι** |
+| **εσύ** | 2nd singular | κάθ**εσαι** | κοιμ**άσαι** |
+| **αυτός / αυτή / αυτό** | 3rd singular | κάθ**εται** | κοιμ**άται** |
+| **εμείς** | 1st plural | καθ**όμαστε** | κοιμ**όμαστε** |
+| **εσείς** | 2nd plural | κάθ**εστε** | κοιμ**άστε** |
+| **αυτοί / αυτές / αυτά** | 3rd plural | κάθ**ονται** | κοιμ**ούνται** |
 
 ### Endings only
 
-| Pronoun | Person | A | B1 | B2 |
-|---|---|---|---|---|
-| **εγώ** | 1st singular | **-ομαι** | **-ιέμαι** | **-άμαι** |
-| **εσύ** | 2nd singular | **-εσαι** | **-ιέσαι** | **-άσαι** |
-| **αυτός / αυτή / αυτό** | 3rd singular | **-εται** | **-ιέται** | **-άται** |
-| **εμείς** | 1st plural | **-όμαστε** | **-ιόμαστε** | **-όμαστε** |
-| **εσείς** | 2nd plural | **-εστε** | **-ιέστε** | **-άστε** |
-| **αυτοί / αυτές / αυτά** | 3rd plural | **-ονται** | **-ιούνται** | **-ούνται** |
+| Pronoun | Person | A | B2 |
+|---|---|---|---|
+| **εγώ** | 1st singular | **-ομαι** | **-άμαι** |
+| **εσύ** | 2nd singular | **-εσαι** | **-άσαι** |
+| **αυτός / αυτή / αυτό** | 3rd singular | **-εται** | **-άται** |
+| **εμείς** | 1st plural | **-όμαστε** | **-όμαστε** |
+| **εσείς** | 2nd plural | **-εστε** | **-άστε** |
+| **αυτοί / αυτές / αυτά** | 3rd plural | **-ονται** | **-ούνται** |
 
 ### High-frequency verbs that live in the passive form
 

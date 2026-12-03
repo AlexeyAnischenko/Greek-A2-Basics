@@ -2,11 +2,11 @@
 
 *Ενότητα 5 — Γραμματική, both slots.*
 
-**A2 had** the aorist and the imperfect as two sets of endings, and the perfect as
-*έχω γράψει*.
+**A2 had** the aorist only, plus ήμουν / είχα / ήξερα as one-form pasts. B1 adds the
+imperfect (παρατατικός) and the perfect.
 
-**B1 adds** three things A2 leaves out: **which one to choose and why**, the
-**consonant rule** that builds the aorist stem, and the **υπερσυντέλικος**.
+**B1 also adds** **which one to choose and why**, the **consonant rule** that builds the aorist
+stem, and the **υπερσυντέλικος**.
 
 ## 1 · The choice — it is aspect again, in the past
 

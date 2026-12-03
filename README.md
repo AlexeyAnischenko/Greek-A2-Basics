@@ -1,21 +1,22 @@
 # Greek A2 — Grammar Drill Sheets
 
 Modern Greek (Νέα Ελληνικά) grammar for A1→A2, written as **tables you can cover and recite**.
-Scope is **A2 only** — anything belonging to B1 has been left out on purpose.
+Scope is **what KLIK A1 + A2 teach** — tenses and declensions the books do not teach have been
+left out on purpose.
 
 ## Read it
 
 | | |
 |---|---|
-| 📖 **Online (all 27 sheets)** | https://alexeyanischenko.github.io/Greek-A2-Basics/ |
-| 📄 **PDF (88 pages, A4)** | https://alexeyanischenko.github.io/Greek-A2-Basics/greek-a2.pdf |
+| 📖 **Online (all 25 sheets)** | https://alexeyanischenko.github.io/Greek-A2-Basics/ |
+| 📄 **PDF (81 pages, A4)** | https://alexeyanischenko.github.io/Greek-A2-Basics/greek-a2.pdf |
 | ⌨ **Greek keyboard** | https://alexeyanischenko.github.io/Greek-A2-Basics/keyboard.html |
 | 🖨 **Noun endings, one page to print** | https://alexeyanischenko.github.io/Greek-A2-Basics/master-grid.pdf |
 | ▦ **Adjective endings, master grid** | https://alexeyanischenko.github.io/Greek-A2-Basics/adjective-grid.html |
 | ▦ **Verb endings, master grid** | https://alexeyanischenko.github.io/Greek-A2-Basics/verb-grid.html |
 | ▦ **Aorist, master grid** | https://alexeyanischenko.github.io/Greek-A2-Basics/aorist-grid.html |
-| ▦ **Past endings by verb group** | https://alexeyanischenko.github.io/Greek-A2-Basics/past-endings-grid.html |
-| ▦ **20 core irregular verbs, all four tenses** | https://alexeyanischenko.github.io/Greek-A2-Basics/core-verbs-grid.html |
+| ▦ **Past simple endings by verb group** | https://alexeyanischenko.github.io/Greek-A2-Basics/past-endings-grid.html |
+| ▦ **20 core irregular verbs: present, past, future** | https://alexeyanischenko.github.io/Greek-A2-Basics/core-verbs-grid.html |
 | ▦ **Irregular verbs, the teacher's list (46 verbs, every tense)** | https://alexeyanischenko.github.io/Greek-A2-Basics/irregular-list.html |
 | ▦ **Irregular verbs, past and future** | https://alexeyanischenko.github.io/Greek-A2-Basics/irregular-grid.html |
 | ▦ **Nouns and adjectives, one grid** | https://alexeyanischenko.github.io/Greek-A2-Basics/mega-grid.html |
@@ -37,12 +38,10 @@ one sheet per page break, with repeating table headers.
 | 8 | Comparison & adverbs |
 | 9 | Pronouns |
 | 10 | Verbs — present |
-| 11 | Verbs — past: aorist or imperfect? |
+| 11 | Verbs — past: the aorist |
 | 11a | **Aorist** — endings, έ- rule, stem table, master grid |
-| 11b | **Aorist — passive** (-θηκα) |
-| 11c | **Imperfect** |
+| 11b | **Past of the -μαι verbs** (κοιμήθηκα, θυμήθηκα, λυπήθηκα) |
 | 12 | Verbs — future & subjunctive (θα / να / ας) |
-| 13 | Verbs — perfect |
 | 14 | Imperative |
 | 15 | Adjectives from verbs (-μένος) |
 | 16 | Irregular verbs |
@@ -80,7 +79,7 @@ python build.py --no-pdf   # HTML only, skips the Chrome print step
 | Source | |
 |---|---|
 | `index.md` | the page-1 sheet (contents + how to drill) |
-| `grammar/*.md` | the 21 topic sheets |
+| `grammar/*.md` | the 24 topic sheets |
 | `build.py` | markdown → `index.html`, `pages/*.html`, `greek-a2.pdf` |
 
 Output is written in place at the repo root so GitHub Pages serves it straight from `main`.
@@ -91,9 +90,9 @@ Only Python (stdlib) is needed; Chrome or Edge is used for the PDF step and is s
 
 | Output | What it is |
 |---|---|
-| `index.html` | All 27 sheets in one self-contained file, with a sticky contents sidebar |
+| `index.html` | All 25 sheets in one self-contained file, with a sticky contents sidebar |
 | `pages/*.html` | One standalone file per sheet |
-| `greek-a2.pdf` | 70-page A4 print, one sheet per page break, colour bands preserved |
+| `greek-a2.pdf` | 81-page A4 print, one sheet per page break, colour bands preserved |
 | `master-grid.html` / `.pdf` | the noun grid alone, one A4 page, grouped by case |
 | `adjective-grid.html` | the adjective grid: type × gender down the side, case × number across, banded by gender |
 | `verb-grid.html` | the verb grid: tense × group down the side, person × number across, banded by tense family |

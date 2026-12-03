@@ -10,7 +10,7 @@ Sort every colour you meet into one of three boxes.
 |---|---|---|
 | **1 · Ordinary adjectives** | κόκκιν**ος**, κόκκιν**η**, κόκκιν**ο** | yes — full type A or B |
 | **2 · Invariable loanwords** | μπλε, γκρι, καφέ, ροζ, μωβ, μπεζ | **never** |
-| **3 · The -ί colours** | πορτοκαλ**ί**, θαλασσ**ί**, βυσσιν**ί** | not at A2 — one form |
+| **3 · The -ί colours** | πορτοκαλ**ί**, βυσσιν**ί** | not at A2 — one form |
 
 ## 1 · The colours that agree
 
@@ -58,20 +58,14 @@ why these are easy to say and easy to mis-hear.
 
 ## 3 · The -ί colours
 
-| Greek | English | Behind it |
-|---|---|---|
-| πορτοκαλ**ί** | orange | πορτοκαλής / πορτοκαλιά / πορτοκαλί |
-| θαλασσ**ί** | sea blue | θαλασσής / θαλασσιά / θαλασσί |
-| βυσσιν**ί** | cherry, maroon | βυσσινής / βυσσινιά / βυσσινί |
-| σταχτ**ί** | ash grey | σταχτής / σταχτιά / σταχτί |
-| ασημ**ί** | silver | ασημής / ασημιά / ασημί |
-| χρυσαφ**ί** | golden | χρυσαφής / χρυσαφιά / χρυσαφί |
+| Greek | English |
+|---|---|
+| πορτοκαλ**ί** | orange |
+| βυσσιν**ί** | cherry, maroon |
 
-These are the **neuter** of an old -ής / -ιά / -ί adjective. The masculine and feminine exist but
-are rare, and at A2 everyone uses the -ί form for everything: *μια πορτοκαλί μπλούζα*,
-*ένα πορτοκαλί αυτοκίνητο*. Treat them as box 2.
+One form for everything: μια πορτοκαλί μπλούζα, ένα πορτοκαλί αυτοκίνητο. Treat them as box 2.
 
-⚠ **η πορτοκαλιά** is the orange **tree**, not the colour. Same for η βυσσινιά (sour-cherry tree).
+⚠ **οι πορτοκαλιές** are orange trees (A1 p.149), not the colour.
 
 ## 4 · Metals and medals
 
@@ -99,8 +93,8 @@ The three metal words are ordinary adjectives, and each means **both** "made of 
 medal is always **χάλκινο**. The separate word **μπρούντζινος** (ο μπρούντζος) exists for the
 material — a bronze statue is *ένα μπρούντζινο άγαλμα* — but never for the medal.
 
-⚠ For the **colour** on its own, not the metal, use the invariable box-3 forms: **ασημί** and
-**χρυσαφί**. *ένα ασημί αυτοκίνητο* (a silver car) — but *ένα ασημένιο δαχτυλίδι* (a ring made
+⚠ For the **colour** on its own, not the metal, use the invariable -ί words **ασημί** and
+**χρυσαφί** (one form, like πορτοκαλί). *ένα ασημί αυτοκίνητο* (a silver car) — but *ένα ασημένιο δαχτυλίδι* (a ring made
 of silver).
 
 ✦ **-ινος / -ένιος = "made of"** — a live pattern: ξύλ**ινος** (wooden), γυάλ**ινος** (glass),
@@ -149,13 +143,12 @@ The neuter singular with **το** in front is how you name a colour on its own.
 
 | | |
 |---|---|
-| **τα μαλλιά** (neuter plural — the adjective is plural too) | **ξανθά** · **καστανά** · **μαύρα** · **γκρίζα** · **άσπρα** μαλλιά |
-| **τα μάτια** | **γαλάζια** · **πράσινα** · **καστανά** · **μαύρα** μάτια |
+| **τα μαλλιά** (neuter plural — the adjective is plural too) | **ξανθά** · **μαύρα** · **μακριά** μαλλιά |
+| **τα μάτια** | **πράσινα** μάτια |
 | the whole person | είναι **ξανθός** / **ξανθιά** · είναι **μελαχρινός** / **μελαχρινή** |
-| red-haired | **κοκκινομάλλης**, κοκκινομάλλ**α**, κοκκινομάλλ**ικο** — the -ης/-α/-ικο type on page 7 |
 
-⚠ Hair and eyes are **plural neuter** in Greek, so the colour is too: *Έχει καστανά μάτια*, never
-*καστανό μάτια*.
+⚠ Hair and eyes are **plural neuter** in Greek, so the colour is too: *Έχει πράσινα μάτια*, never
+*πράσινο μάτια*.
 
 ## 9 · Set phrases
 

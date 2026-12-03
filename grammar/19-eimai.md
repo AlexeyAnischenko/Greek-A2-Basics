@@ -1,7 +1,7 @@
 # 19 · The verb είμαι (to be)
 
 The most common verb in Greek, and the one that behaves least like the others.
-Learn it as its own thing — the patterns on pages 10–13 mostly do **not** apply to it.
+Learn it as its own thing — the patterns on pages 10–12 mostly do **not** apply to it.
 
 ## What makes it different ⚠
 
@@ -9,8 +9,7 @@ Learn it as its own thing — the patterns on pages 10–13 mostly do **not** ap
 |---|---|
 | have an aorist (έγραψα) | **no aorist** — one past tense only |
 | have a dependent form (να γράψω) | **no dependent form** |
-| have two futures (θα γράψω / θα γράφω) | **one future** only |
-| have a perfect (έχω γράψει) | **no perfect** |
+| build θα and να on the dependent form (θα γράψω) | **θα / να + the present form** (θα είμαι) |
 | take an object in the accusative | takes a **nominative** after it |
 
 So there is far less to learn than for a normal verb — but the forms are irregular
@@ -42,7 +41,7 @@ coincidence, but do not try to derive them. Just learn the six.
 
 ## 2. Past — "I was"
 
-Only **one** past tense (the imperfect). There is no aorist, so this covers both
+Only **one** past tense. There is no aorist, so this covers both
 "I was" and "I have been".
 
 | Pronoun | Greek | English |
@@ -56,7 +55,6 @@ Only **one** past tense (the imperfect). There is no aorist, so this covers both
 
 ⚠ **ήταν** again covers both 3rd singular and 3rd plural.
 ⚠ The stress is on **ή-** in every form.
-✦ In speech you will also hear **ήμουνα, ήσουνα, ήτανε** — same meaning, more colloquial.
 
 | Greek | English |
 |---|---|
@@ -68,7 +66,7 @@ Only **one** past tense (the imperfect). There is no aorist, so this covers both
 
 ## 3. Future — "I will be"
 
-One future only, because there is no dependent form to build a second one from.
+θα + the present forms:
 
 | Pronoun | Greek | English |
 |---|---|---|

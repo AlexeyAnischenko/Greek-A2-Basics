@@ -2,8 +2,8 @@
 
 **Cardinal** answers *Πόσα;* — how many. **Ordinal** answers *Ποιος;* — which one in the order.
 
-The difference that matters: a cardinal is **almost always invariable** (only 1, 3, 4, the hundreds
-and 1000 change — page 19 §2). An **ordinal is a full type-A adjective** and *always* agrees with
+The difference that matters: a cardinal is **almost always invariable** (only 1, 3 and 4
+change — page 19 §2). An **ordinal is a full type-A adjective** and *always* agrees with
 its noun in gender, case and number.
 
 ο **πρώτος** όροφος · η **πρώτη** φορά · το **πρώτο** παιδί · στους **πρώτους** μήνες
@@ -73,20 +73,17 @@ millimetre — literally "the hundredth" and "the thousandth" (of a metre).
 ⚠ **Both words take the ending.** *εικοστός πρώτη* and *εικοστή πρώτος* are both wrong — they
 agree with the same noun, so they carry the same ending.
 
-## 4 · Declension — type A, two stress patterns
+## 4 · Declension — type A, like πρώτος
 
 | | Nom sg | Acc sg | Gen sg | Nom pl | Acc pl | Gen pl |
 |---|---|---|---|---|---|---|
 | **πρώτος** — stem-stressed, M | πρώτ**ος** | πρώτ**ο** | πρώτ**ου** | πρώτ**οι** | πρώτ**ους** | πρώτ**ων** |
 | **πρώτος** — F | πρώτ**η** | πρώτ**η** | πρώτ**ης** | πρώτ**ες** | πρώτ**ες** | πρώτ**ων** |
 | **πρώτος** — N | πρώτ**ο** | πρώτ**ο** | πρώτ**ου** | πρώτ**α** | πρώτ**α** | πρώτ**ων** |
-| **εικοστός** — end-stressed, M | εικοστ**ός** | εικοστ**ό** | εικοστ**ού** | εικοστ**οί** | εικοστ**ούς** | εικοστ**ών** |
-| **εικοστός** — F | εικοστ**ή** | εικοστ**ή** | εικοστ**ής** | εικοστ**ές** | εικοστ**ές** | εικοστ**ών** |
-| **εικοστός** — N | εικοστ**ό** | εικοστ**ό** | εικοστ**ού** | εικοστ**ά** | εικοστ**ά** | εικοστ**ών** |
 
-Everything 1st–12th follows **πρώτος** (stress never moves). Everything in **-στός** — all the
-tens, the hundreds, the thousands — follows **εικοστός**. Nothing else to learn: it is the plain
-type-A grid from page 7.
+All of 1st–10th follow **πρώτος** (stress never moves). It is the plain type-A grid from page 7.
+The -στός ordinals in §1–§3 (εικοστός, τριακοστός…) are type A with the stress on the ending:
+εικοστός / εικοστή / εικοστό, εικοστού.
 
 ## 5 · How they are actually written: 1ος, 2η, 3ο
 
@@ -148,5 +145,5 @@ you mean**, which means you still have to know the gender and case:
 | the last bus | το τελευταίο λεωφορείο |
 | my second language | η δεύτερη γλώσσα μου |
 
-✦ Cardinals in full — which ones decline, the hundreds, the clock, dates, days and months — are on
+✦ Cardinals in full — which ones change with gender, the clock, dates, days and months — are on
 page 19, **Numbers, Time & Dates**.

@@ -8,8 +8,6 @@
 
 The adjective still agrees with its noun: **πιο** ψηλ**ός** / ψηλ**ή** / ψηλ**ό**.
 
-⚠ **Never** combine two comparatives: ~~πιο ψηλότερος~~.
-
 ## 2. "than" — από + accusative
 
 | Greek | English |
@@ -26,30 +24,18 @@ The adjective still agrees with its noun: **πιο** ψηλ**ός** / ψηλ**ή
 |---|---|
 | article + **πιο** + adjective | Είναι **ο πιο** ψηλός μαθητής. |
 | | Αυτό είναι **το πιο** ακριβό. |
-| "…of all" | Είναι **ο πιο** καλός **απ' όλους**. |
+| "…of all" | **Πιο πολύ από όλα** μου αρέσει το Παρίσι. (A1 p.209) |
 
 For "very / extremely", A2 uses **πολύ** or **πάρα πολύ**: πολύ ψηλός, πάρα πολύ ακριβό.
 
-## 4. Irregular comparison ⚠ memorise these four
+## 4. More / less
 
-These are so common that A2 expects them.
-
-| Adjective | Comparative | Superlative |
-|---|---|---|
-| **καλός** (good) | **καλύτερος** | ο καλύτερος |
-| **κακός** (bad) | **χειρότερος** | ο χειρότερος |
-| **μεγάλος** (big) | **μεγαλύτερος** | ο μεγαλύτερος |
-| **μικρός** (small) | **μικρότερος** | ο μικρότερος |
-
-Also useful: **πολύς** → **περισσότερος** (more) · **λίγος** → **λιγότερος** (less).
-
-Adverb forms: καλά→**καλύτερα**, άσχημα→**χειρότερα**, πολύ→**περισσότερο**, λίγο→**λιγότερο**.
+**πιο πολύ** (more) · **πιο λίγο** (less), KLIK’s forms. Also **περισσότερος, -η, -ο** / **περισσότερο**: Για περισσότερες πληροφορίες… (exam ads).
 
 ## 5. Equality
 
 | Structure | Example |
 |---|---|
-| **τόσο… όσο** (as… as) | Είναι **τόσο** ψηλός **όσο** εγώ. |
 | **ίδιος… με** (the same as) | Έχω το **ίδιο** βιβλίο **με** σένα. |
 | **σαν** (like) | Είναι **σαν** αδερφός μου. |
 | **λίγο / αρκετά / πολύ / πάρα πολύ** | λίγο κρύο → πάρα πολύ κρύο |
@@ -90,13 +76,13 @@ A few common adverbs end in **-ως** and are simply learned as words:
 
 | Say in Greek | Answer |
 |---|---|
-| bigger | πιο μεγάλος / μεγαλύτερος |
-| better | καλύτερος |
-| worse | χειρότερος |
-| the best book | το καλύτερο βιβλίο |
+| bigger | πιο μεγάλος |
+| better | πιο καλός |
+| worse | πιο κακός / πιο άσχημος |
+| the best book | το πιο καλό βιβλίο |
 | more expensive than me | πιο ακριβό από μένα |
-| as tall as you | τόσο ψηλός όσο εσύ |
 | very quickly | πολύ γρήγορα |
 | I'm fine | Είμαι καλά |
-| the most difficult of all | ο πιο δύσκολος απ' όλους |
+| the most difficult of all | ο πιο δύσκολος από όλους |
 | a cheaper hotel | ένα πιο φτηνό ξενοδοχείο |
+| more people | πιο πολλοί / περισσότεροι άνθρωποι |

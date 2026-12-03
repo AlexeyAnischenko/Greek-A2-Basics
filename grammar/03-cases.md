@@ -13,7 +13,7 @@ four column headings actually mean, and which question word asks for which one.
 |---|---|---|---|---|
 | **Nominative** | Ονομαστική | the **subject** — who or what does it | Ποιος; Τι; | **Ο Γιάννης** διαβάζει. — **John** is reading. |
 | **Accusative** | Αιτιατική | the **direct object**, and anything after a preposition | Ποιον; Τι; | Βλέπω **τον Γιάννη**. — I see **John**. |
-| **Genitive** | Γενική | **possession**, and the person something is given to | Τίνος; | Το σπίτι **του Γιάννη** — **John's** house |
+| **Genitive** | Γενική | **possession** (of / 's); as a weak pronoun (μου, σου, του…), the person something is given to | Τίνος; | Το σπίτι **του Γιάννη** — **John's** house |
 | **Vocative** | Κλητική | **calling** someone | — | **Γιάννη**, έλα! — **John**, come! |
 
 ## The same name in all four
@@ -70,25 +70,24 @@ both sides of the sentence are subjects, so nothing changes: Αυτός είνα
 | κοιτάζω **τη θάλασσα** | look **at** the sea |
 | πληρώνω **τον λογαριασμό** | pay **for** the bill |
 
-## 3 · Genitive — "of", "'s", and "to someone"
+## 3 · Genitive — "of", "'s", and "to him/her" (pronouns)
 
 | Use | Example | English |
 |---|---|---|
 | Possession | Το σπίτι **του Γιάννη** | John's house |
 | Possession | Η πόρτα **του σπιτιού** | the door of the house |
 | Possession (plural) | Η μητέρα **των παιδιών** | the children's mother |
-| Indirect object | Δίνω **του Γιάννη** ένα δώρο. | I give John a present. |
+| Indirect object (weak pronoun) | **Του** έδωσα ένα δώρο. | I gave him a present. |
 | Possessive pronoun | το σπίτι **μου** | my house |
 
-⚠ Greek has **no dative case**. "To / for someone" is either the genitive **or** σε + accusative,
-and in everyday speech **σε + accusative wins**:
+⚠ Greek has **no dative case**. "To someone" is **σε + accusative** for a noun, or a weak genitive pronoun:
 
-| Genitive | σε + accusative (more common) |
+| σε + accusative | weak pronoun |
 |---|---|
-| Δίνω **της Μαρίας** το βιβλίο. | Δίνω το βιβλίο **στη Μαρία**. |
-| Λέω **του παιδιού** την αλήθεια. | Λέω την αλήθεια **στο παιδί**. |
+| Δίνω το βιβλίο **στη Μαρία**. | **Της** δίνω το βιβλίο. |
+| Λέω την αλήθεια **στο παιδί**. | **Του** λέω την αλήθεια. |
 
-⚠ But with **weak pronouns** the genitive is the normal choice: **Μου** έδωσε το βιβλίο (he gave
+⚠ With **weak pronouns** the genitive is the normal choice: **Μου** έδωσε το βιβλίο (he gave
 **me** the book). Those little words — μου, σου, του, της, μας, σας, τους — *are* the genitive.
 
 ⚠ Word order: the genitive comes **after** the thing owned — το σπίτι του Γιάννη, never the reverse.
@@ -210,7 +209,7 @@ seeing — no matter which one comes first. In English, swapping the two would r
 | Is it receiving the action directly? | **Accusative** |
 | Is there a preposition in front of it? | **Accusative**, always |
 | Does it mean "of…" or "…'s"? | **Genitive** |
-| Is it the person given / told something? | **Genitive**, or σε + accusative |
+| Is it the person given / told something? | **σε + accusative** (as a pronoun: μου / σου / του… = genitive) |
 | Am I calling this person? | **Vocative** |
 
 ## Drill — spot the case
@@ -223,5 +222,5 @@ seeing — no matter which one comes first. In English, swapping the two would r
 | **Γιατρέ**, πονάω! | vocative — calling him |
 | Πάω **στον γιατρό**. | accusative — after σε |
 | Η Άννα είναι **δασκάλα**. | nominative — after είμαι |
-| Έδωσα **της Άννας** το βιβλίο. | genitive — indirect object |
+| **Της** έδωσα το βιβλίο. | genitive — weak pronoun, "to her" |
 | Μείναμε **δύο μέρες**. | accusative — how long |

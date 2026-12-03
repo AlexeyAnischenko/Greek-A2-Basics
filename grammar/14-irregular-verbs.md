@@ -1,11 +1,11 @@
 # 14 · Irregular Verbs — the A2 master list
 
 Columns: **Present** · **Aorist** (1st singular past) · **Dependent** (να-form) · **Imperative** (2nd singular / plural).
-The dependent column is also what you need for **θα** (future) and, with **-ει**, for **έχω** (perfect).
+The dependent column is also what you need for **θα** (future).
 
-▦ **The full list** — all 124 irregular verbs from the KLIK A1 + A2 books and the exam papers, with the past continuous and the future: [Irregular verbs — past and future](https://alexeyanischenko.github.io/Greek-A2-Basics/irregular-grid.html).
+▦ **The full list** — every irregular verb from the KLIK A1 + A2 books and the exam papers, with the past and the future: [Irregular verbs — past and future](https://alexeyanischenko.github.io/Greek-A2-Basics/irregular-grid.html).
 
-▦ **The teacher's list** — 46 verbs in 5 groups, every tense in one row, both futures and the perfect: [Irregular verbs — the teacher's list](https://alexeyanischenko.github.io/Greek-A2-Basics/irregular-list.html).
+▦ **The teacher's list** (her handout, wider than KLIK: it also has the past continuous, the future continuous and the perfect) — 46 verbs in 5 groups: [Irregular verbs — the teacher's list](https://alexeyanischenko.github.io/Greek-A2-Basics/irregular-list.html).
 
 ⚠ Every verb below is in the **A2 wordlist**. Twenty-one that used to be here are not, and have been removed: τυχαίνω, σέρνω, δέρνω, κρίνω, πιάνω, διώχνω, κλαίω, φταίω, γελάω, διψάω, γερνάω, κρεμάω, χωράω, τραβάω, φυλάω, συγχωρώ, στέκομαι, σηκώνομαι, δέχομαι, υπόσχομαι, εργάζομαι. They are real Greek — look one up if you meet it, but none of them is A2 vocabulary.
 
@@ -13,8 +13,8 @@ The dependent column is also what you need for **θα** (future) and, with **-ε
 
 | Present | Meaning | Aorist | Dependent | Imperative |
 |---|---|---|---|---|
-| **είμαι** | be | ήμουν *(imperfect)* | να είμαι | να είσαι / να είστε *(page 21)* |
-| **έχω** | have | είχα *(imperfect)* | να έχω | να έχεις / να έχετε |
+| **είμαι** | be | ήμουν *(the only past)* | να είμαι | να είσαι / να είστε *(page 21)* |
+| **έχω** | have | είχα *(the only past)* | να έχω | να έχεις / να έχετε |
 | **πάω / πηγαίνω** | go | **πήγα** | να πάω | πήγαινε / πηγαίνετε |
 | **έρχομαι** | come | **ήρθα** | να έρθω | **έλα / ελάτε** |
 | **βλέπω** | see | **είδα** | να δω | δες / δείτε |
@@ -31,7 +31,7 @@ The dependent column is also what you need for **θα** (future) and, with **-ε
 | **μένω** | stay / live | **έμεινα** | να μείνω | μείνε / μείνετε |
 | **βάζω** | put | **έβαλα** | να βάλω | βάλε / βάλτε |
 | **βγάζω** | take out | **έβγαλα** | να βγάλω | βγάλε / βγάλτε |
-| **γίνομαι** | become | **έγινα** | να γίνω | γίνε / γίνετε |
+| **γίνομαι** | become | **έγινα** | να γίνω | — |
 | **ξέρω** | know | ⚠ **ήξερα** only | να ξέρω | — |
 
 ## Tier 2 — -αίνω verbs (all irregular)
@@ -58,7 +58,7 @@ The dependent column is also what you need for **θα** (future) and, with **-ε
 | στέλνω | send | **έστειλα** | να στείλω | στείλε / στείλτε |
 | πλένω | wash | **έπλυνα** | να πλύνω | πλύνε / πλύντε |
 | ξεπλένω | rinse | **ξέπλυνα** | να ξεπλύνω | ξέπλυνε / ξεπλύντε |
-| παραγγέλνω | order | **παρήγγειλα** | να παραγγείλω | παράγγειλε / παραγγείλτε |
+| παραγγέλνω | order | παρήγγειλα *(not in KLIK)* | να παραγγείλω | — |
 | περιμένω | wait | **περίμενα** | να περιμένω | περίμενε / περιμένετε |
 | αφήνω | leave / let | **άφησα** | να αφήσω | **άσε / άστε** |
 | σβήνω | erase / turn off | **έσβησα** | να σβήσω | σβήσε / σβήστε |
@@ -115,20 +115,18 @@ The dependent column is also what you need for **θα** (future) and, with **-ε
 | Present | Meaning | Aorist | Dependent | Imperative |
 |---|---|---|---|---|
 | έρχομαι | come | **ήρθα** ⚠ | να έρθω | έλα / ελάτε |
-| γίνομαι | become | **έγινα** ⚠ | να γίνω | γίνε / γίνετε |
+| γίνομαι | become | **έγινα** ⚠ | να γίνω | — |
 | κάθομαι | sit | **κάθισα** ⚠ | να καθίσω | κάτσε / καθίστε |
-| σκέφτομαι | think | σκέφτηκα | να σκεφτώ | σκέψου / σκεφτείτε |
+| σκέφτομαι | think | — | να σκεφτώ | σκεφτείτε |
 | κοιμάμαι | sleep | κοιμήθηκα | να κοιμηθώ | κοιμήσου / κοιμηθείτε |
 | θυμάμαι | remember | θυμήθηκα | να θυμηθώ | θυμήσου / θυμηθείτε |
-| φοβάμαι | fear | φοβήθηκα | να φοβηθώ | — |
+| φοβάμαι | fear | — | — | — |
 | λυπάμαι | be sorry | λυπήθηκα | να λυπηθώ | — |
-| χρειάζομαι | need | χρειάστηκα | να χρειαστώ | — |
-| φαίνομαι | seem | φάνηκα | να φανώ | — |
-| βρίσκομαι | be located | βρέθηκα | να βρεθώ | — |
-| αισθάνομαι | feel | αισθάνθηκα | να αισθανθώ | — |
-| ντύνομαι | get dressed | ντύθηκα | να ντυθώ | ντύσου / ντυθείτε |
-| πλένομαι | wash oneself | πλύθηκα | να πλυθώ | πλύσου / πλυθείτε |
-| ετοιμάζομαι | get ready | ετοιμάστηκα | να ετοιμαστώ | ετοιμάσου / ετοιμαστείτε |
+| χρειάζομαι | need | — | να χρειαστώ | — |
+| φαίνομαι | seem | φάνηκε / φάνηκαν (3rd person only) | — | — |
+| βρίσκομαι | be located | — | — | — |
+| αισθάνομαι | feel | — | — | — |
+| ντύνομαι | get dressed | — | να ντυθώ | — |
 
 ## Impersonal verbs (3rd person only)
 

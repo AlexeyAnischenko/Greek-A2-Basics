@@ -2,8 +2,8 @@
 
 *Ενότητα 4 — Γραμματική, both slots.*
 
-**A2 had** types A and B in full, type C (-ύς/-ιά/-ύ) and the -ης/-α/-ικο type as rows on
-the master grid, and comparison as *πιο* / *ο πιο* plus four irregulars.
+**A2 had** types A and B in full, the -ός/-ιά/-ό type (γλυκιά) and πολύς, type C (-ύς/-ιά/-ύ)
+for recognition only, and comparison as *πιο* / *ο πιο*.
 
 **B1 adds** all three minority types **fully declined, with the vocative and the genitive
 plural**, and the third degree — the **απόλυτος υπερθετικός** (άριστος, κάκιστος, μέγιστος)
@@ -56,7 +56,7 @@ single cell covers masculine, feminine and neuter.
 | **Κλητική** | θαλασσι**οί** | θαλασσι**ές** | θαλασσι**ά** |
 
 ✦ This is the class the **-ί colours** come from — θαλασσί, πορτοκαλί, βυσσινί, σταχτί,
-χρυσαφί (A2 page 7a). The colours sheet says to treat them as invariable at A2, and that
+χρυσαφί (A2 page 7a has πορτοκαλί and βυσσινί). The colours sheet says to treat them as invariable at A2, and that
 is still the right advice in speech. **This is the paradigm they would follow if you did
 decline them.**
 
@@ -84,9 +84,7 @@ the masculine.
 | **Κλητική** | τεμπέλ**ηδες** | τεμπέλ**ες** | τεμπέλ**ικα** |
 
 ⚠ **The feminine genitive plural is left blank.** The course prints a bare dash in that
-cell and gives no form at all — it does not consider *των τεμπέλων* usable. The A2 sheet
-(page 7) does give **-ων** on that row; take the dash as the stronger signal and simply
-avoid the form. Rephrase instead: *η γνώμη των τεμπέλικων παιδιών*, not *των τεμπέλων*.
+cell and gives no form at all — it does not consider *των τεμπέλων* usable. Avoid the form. Rephrase instead: *η γνώμη των τεμπέλικων παιδιών*, not *των τεμπέλων*.
 
 ⚠ **των τεμπέληδων** is the masculine genitive plural, and it is the same **-ηδων** the
 ανισοσύλλαβα nouns take — ο μανάβης → των μανάβηδων (sheet 01). The adjective borrows the
