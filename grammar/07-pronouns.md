@@ -22,6 +22,8 @@ Use them only for emphasis or contrast: Εγώ πάω, εσύ μένεις.
 
 The weak pronoun you need depends on the question the verb answers.
 
+KLIK: the direct set με, σε, τον… is taught in A1 Unit 7 (p.169–170); the indirect set μου, σου, του… in A2 Unit 2 (p.60), and the two side by side on A2 p.61.
+
 | Question | Object | Case | Weak pronouns |
 |---|---|---|---|
 | **Ποιον; Ποια; Τι;** (whom? what?) | **direct** (άμεσο) | accusative | με, σε, τον, τη(ν), το, μας, σας, τους, τις, τα |
@@ -88,6 +90,8 @@ The noun goes **after** the verb, in the accusative: ο Κώστας → **στ�
 
 When both objects are pronouns, the **genitive (to whom) comes first**, then the **accusative (what)**,
 and both stand before the verb.
+
+**Level:** KLIK has no table for this; it uses it in its texts (examples below). Learn to recognise it first; saying it yourself is a bonus at A2.
 
 | Full sentence | One pronoun | Two pronouns | English |
 |---|---|---|---|
