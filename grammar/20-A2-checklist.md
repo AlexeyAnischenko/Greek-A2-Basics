@@ -60,8 +60,8 @@ from the glossary because the book teaches them as grammar, not as vocabulary. T
 | # | Can I… | ✓ |
 |---|---|---|
 | 20 | recite the weak accusative set: με σε τον την το μας σας τους τις τα | |
-| 21 | recite the weak genitive set: μου σου του της μας σας τους | |
-| 22 | place weak pronouns before the verb, and after a positive imperative | |
+| 21 | recite the weak genitive set: μου σου του της μας σας τους, and pick it for σε-verbs (Της τηλεφώνησα, but Τη βλέπω) | |
+| 22 | place weak pronouns before the verb, and after a positive imperative; with two, genitive first (Της το έδωσα) | |
 | 23 | use possessives with the article kept (το σπίτι μου) | |
 | 24 | use δικός μου for emphasis | |
 | 25 | use the double article: αυτό το βιβλίο, όλα τα παιδιά | |

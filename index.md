@@ -47,7 +47,7 @@ out on purpose, so if a rule is not here, you do not need it yet — and when yo
 | **7** | grammar/05-adjectives.md | Adjectives | Types A / B, -ός/-ιά/-ό, πολύς, colours (C to recognise) |
 | **7a** | grammar/05a-colours.md | **Colours** | The three kinds of colour word — which agree, which never change |
 | **8** | grammar/06-comparison.md | Comparison | πιο … από, ο πιο (recognition), πιο πολύ / περισσότερο, adverbs in -α |
-| **9** | grammar/07-pronouns.md | Pronouns | Personal (strong / weak), possessive, demonstrative, που |
+| **9** | grammar/07-pronouns.md | Pronouns | Personal (strong / weak), direct vs indirect object, two pronouns together, possessive, demonstrative, που |
 | **10** | grammar/08-verbs-present.md | Verbs — present | Active + the -ομαι / -άμαι verbs (έρχομαι, κοιμάμαι), groups A / B1 / B2 |
 | **11** | grammar/09-verbs-past.md | Verbs — past | The aorist, plus the fixed pasts ήμουν, ήταν, είχα, ήξερα, θα ήθελα |
 | **11a** | grammar/09a-aorist.md | **Aorist** | Endings, the έ- rule, stem table, **aorist master grid** |
