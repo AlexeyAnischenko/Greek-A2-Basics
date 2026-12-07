@@ -5,7 +5,7 @@ The dependent column is also what you need for **θα** (future).
 
 ▦ **The full list** — every irregular verb from the KLIK A1 + A2 books and the exam papers, with the past and the future: [Irregular verbs — past and future](https://alexeyanischenko.github.io/Greek-A2-Basics/irregular-grid.html).
 
-▦ **The teacher's list** (her handout, wider than KLIK: it also has the past continuous, the future continuous and the perfect) — 46 verbs in 5 groups: [Irregular verbs — the teacher's list](https://alexeyanischenko.github.io/Greek-A2-Basics/irregular-list.html).
+▦ **The teacher's list** (her handout, wider than KLIK: it also has the past continuous, the future continuous and the perfect, which is beyond KLIK A2) — 46 verbs in 5 groups: [Irregular verbs — the teacher's list](https://alexeyanischenko.github.io/Greek-A2-Basics/irregular-list.html).
 
 ⚠ Every verb below is in the **A2 wordlist**. Twenty-one that used to be here are not, and have been removed: τυχαίνω, σέρνω, δέρνω, κρίνω, πιάνω, διώχνω, κλαίω, φταίω, γελάω, διψάω, γερνάω, κρεμάω, χωράω, τραβάω, φυλάω, συγχωρώ, στέκομαι, σηκώνομαι, δέχομαι, υπόσχομαι, εργάζομαι. They are real Greek — look one up if you meet it, but none of them is A2 vocabulary.
 

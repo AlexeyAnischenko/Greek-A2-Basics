@@ -1943,13 +1943,13 @@ def make_irregular_list():
             n += 1
     head = [('Present', 'pr'), ('Simple past', 'pa'), ('Past continuous', 'pa'),
             ('Simple future', 'fu'), ('Future continuous', 'fu'),
-            ('Present perfect / Past perfect', ''), ('English', '')]
+            ('Present perfect / Past perfect<br><span class="bk">beyond KLIK A2</span>', 'pf'), ('English', '')]
     thead = '<thead><tr>%s</tr></thead>' % ''.join(
         '<th%s>%s</th>' % (' class="%s"' % c if c else '', t) for t, c in head)
     blocks = []
     for title, rows in sections:
         body = ''.join('<tr>%s</tr>' % ''.join(
-            '<td%s>%s</td>' % (' class="v"' if i == 0 else (' class="en"' if i == 6 else ''),
+            '<td%s>%s</td>' % (' class="v"' if i == 0 else (' class="en"' if i == 6 else (' class="pf"' if i == 5 else '')),
                                html.escape(c)) for i, c in enumerate(r)) for r in rows)
         blocks.append('<h2>%s <span class="cnt">(%d)</span></h2>'
                       '<table class="ilist">%s<tbody>%s</tbody></table>'
@@ -1965,15 +1965,19 @@ def make_irregular_list():
            'table.ilist th.fu{background:var(--fu-bg);color:var(--fu-fg)}'
            '@media (max-width:900px){table.ilist{font-size:9.5pt}table.ilist th{font-size:8.5pt;padding:6px 5px}}'
            'table.ilist th:nth-child(6){width:16%}'
+           'table.ilist th.pf,table.ilist td.pf{color:var(--sub);font-style:italic}'
+           'table.ilist th.pf .bk{font-size:8.5pt;font-weight:400}'
            '</style>')
     note_html = ('<div class="notes"><ul>%s</ul>'
+                 '<b>The perfect column is beyond KLIK A2:</b> neither KLIK book teaches the present or past perfect '
+                 '(έχω / είχα + -ει form), so it is not needed for the A2 exam.<br>'
                  '<b>Click any cell to copy it.</b> More verbs: the '
                  '<a href="irregular-grid.html">full irregular list</a> (124 verbs) and the '
                  '<a href="core-verbs-grid.html">20 core irregular verbs</a> in all six persons.'
                  '</div>' % ''.join('<li>%s</li>' % html.escape(t) for t in notes))
     doc = grid_page('Greek A2 &middot; Irregular verbs &mdash; the teacher&rsquo;s list',
                     '%d verbs in 5 groups, every tense in one row: present, both pasts, both '
-                    'futures and the perfect.' % n,
+                    'futures and the perfect (beyond KLIK A2).' % n,
                     css + ''.join(blocks), '', note_html, TAP_JS)
     path = os.path.join(DIST, 'irregular-list.html')
     io.open(path, 'w', encoding='utf-8', newline='\n').write(doc)
